@@ -23,7 +23,7 @@
   --border: oklch(0.33 0.036 250 / 0.55);
   --input: oklch(0.37 0.035 250);
   --ring: var(--primary);
-  --violet: oklch(0.63 0.21 285);
+  --violet: oklch(1 0 0);
   --land: oklch(0.5 0.055 228);
   --panel: oklch(0.19 0.035 258 / 0.6);
   --band: oklch(0.17 0.035 260);
