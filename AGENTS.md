@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Website architecture
+- Keep shared navigation, footer and language state in the root shell so bilingual navigation works consistently across pages.
+- Store all editable website copy in the paired locale JSON files so content stays separate from page presentation.
+- Use a geographic dot-map with SVG route overlays for corridor visuals so map motion remains lightweight and the ecosystem is interactive.
+- Partnership inquiries prepare a mailto draft and never claim server delivery; this frontend-only site has no connected email backend.
+- Keep each public page in its own TanStack leaf route with unique metadata for shareable corporate content.

@@ -1,0 +1,203 @@
+{
+  "nav": ["Home", "Platform", "Technology", "Ecosystem", "About"],
+  "partner": "Partner With Us",
+  "tagline": "GLOBAL ACCESS-AS-A-SERVICE",
+  "heroTitle": ["Global Access,", "Delivered as", "a Service."],
+  "heroText": "Connecting Malaysia, China and ASEAN logistics through one intelligent platform. Built for a world that moves together.",
+  "explore": "Explore the Platform",
+  "based": "DEVELOPED IN MALAYSIA. CONNECTED TO THE WORLD.",
+  "scroll": "DISCOVER THE ECOSYSTEM",
+  "active": "Active corridor",
+  "soon": "Coming Soon",
+  "mapLabel": "MALAYSIA–CHINA–ASEAN CORRIDOR",
+  "hub": "MALAYSIA HUB",
+  "mapCaption": "ONE PLATFORM. A CONNECTED REGION.",
+  "gaasLabel": "THE GAAS MODEL",
+  "gaasTitle": "Access is the new advantage.",
+  "gaasText": "Global Access-as-a-Service gives logistics players the technology, network and visibility to move beyond borders.",
+  "steps": [
+    ["Connect", "Join a connected ecosystem of regional logistics players."],
+    ["Access", "Unlock trade corridors through one digital platform."],
+    ["Grow", "Expand your reach with shared infrastructure and intelligence."]
+  ],
+  "pillarsLabel": "OUR TECHNOLOGY FOUNDATION",
+  "pillarsTitle": "Three pillars. One connected future.",
+  "pillarsText": "Purpose-built technology meets regional expertise to power the next generation of cross-border trade.",
+  "pillars": [
+    [
+      "ARV Freight OS",
+      "The digital operating system for modern logistics. One workspace for bookings, shipments and your partner network.",
+      "Explore the platform"
+    ],
+    [
+      "IoT & Smart Tracking",
+      "Connected devices bring GPS and temperature visibility to your cargo, from origin to destination.",
+      "Discover our technology"
+    ],
+    [
+      "Corridor Ecosystem",
+      "Local expertise. Regional access. A connected network across Malaysia, China and ASEAN.",
+      "Explore the ecosystem"
+    ]
+  ],
+  "stats": ["Trade corridors", "Ecosystem partners", "Shipments tracked", "Countries connected"],
+  "statsNote": "METRICS TO BE UPDATED",
+  "engagement": "Industry Engagements & Collaborations",
+  "engagementText": "An ecosystem built through meaningful conversations and shared ambition.",
+  "logo": "LOGO PLACEHOLDER",
+  "ctaTitle": "Building the digital backbone\nof cross-border trade.",
+  "ctaText": "Let’s build it together.",
+  "footerText": "Technology that connects logistics.\nAccess that opens possibilities.",
+  "quick": "Explore",
+  "contact": "Get in touch",
+  "registration": "SSM Registration: [XXXXXXXX-X]",
+  "address": "[Full company address]\nSelangor, Malaysia",
+  "rights": "All rights reserved.",
+  "sisterLink": "Visit ARV Freight",
+  "linkedIn": "LinkedIn · link to be added",
+  "platformLabel": "OUR PLATFORM",
+  "platformTitle": "ARV Freight OS",
+  "platformIntro": "One operating system. A clearer view of your logistics.",
+  "platformText": "Developed by ARV Tech and hosted in Malaysia, ARV Freight OS brings essential logistics workflows into one connected digital workspace.",
+  "modulesLabel": "A CONNECTED WORKSPACE",
+  "modulesTitle": "Built around the way logistics moves.",
+  "modules": [
+    ["Booking & quotation", "Bring quote requests and booking workflows into one place."],
+    ["Shipment tracking", "Follow shipment progress with a shared operational view."],
+    ["Documentation", "Keep shipment documents connected to the work they support."],
+    ["Partner network", "Coordinate with the people and businesses across your network."],
+    ["Analytics dashboard", "Turn operational information into clearer business decisions."]
+  ],
+  "editable": "Module placeholder · subject to refinement",
+  "how": "From connection to coordination.",
+  "platformSteps": [
+    ["Connect your network", "Bring your operations and ecosystem together."],
+    ["Manage your workflows", "Coordinate bookings, documents and shipments."],
+    ["See the bigger picture", "Access shared visibility across your trade corridors."]
+  ],
+  "dashboardTitle": "Operations overview",
+  "dashboardBadge": "ILLUSTRATIVE PREVIEW",
+  "dashboardNav": ["Overview", "Shipments", "Documents", "Network"],
+  "dashboardStats": ["Active shipments", "In transit", "Documents ready"],
+  "dashboardTable": ["Reference", "Trade corridor", "Status"],
+  "dashboardRows": [
+    ["DEMO-001", "Malaysia → China", "In transit"],
+    ["DEMO-002", "China → ASEAN", "Booked"],
+    ["DEMO-003", "Malaysia → ASEAN", "Documentation"]
+  ],
+  "dashboardNote": "Concept dashboard — sample data, not live platform metrics.",
+  "techLabel": "CONNECTED INTELLIGENCE",
+  "techTitle": "Visibility beyond the border.",
+  "techIntro": "Connecting physical cargo with digital intelligence.",
+  "techText": "From location to condition, our technology pipeline is designed to make logistics more visible, connected and accountable.",
+  "iotTitle": "IoT GPS + temperature tracking",
+  "iotText": "Location and temperature signals give logistics teams a clearer view of cargo in motion. For cold-chain operations, condition visibility supports more informed decisions.",
+  "iotTags": ["GPS location", "Temperature visibility", "Cold-chain use case"],
+  "sealTitle": "sm4rtSeal",
+  "rnd": "In R&D",
+  "sealText": "Our smart-seal research explores a connected layer of cargo integrity and visibility. Currently in research and development; not a commercially available product.",
+  "visionTitle": "The connected logistics vision",
+  "visionText": "Devices, platforms and corridor partners working as one ecosystem — turning disconnected events into a more complete operational picture.",
+  "diagram": ["Cargo & devices", "Secure connectivity", "ARV Freight OS", "Operational visibility"],
+  "ecoLabel": "THE CORRIDOR ECOSYSTEM",
+  "ecoTitle": "Local roots. Regional reach.",
+  "ecoIntro": "A connected vision for Malaysia–China–ASEAN trade.",
+  "ecoText": "Explore the regions at the heart of our corridor ecosystem, with Malaysia as the technology and coordination hub.",
+  "regions": [
+    [
+      "Malaysia",
+      "Technology & coordination hub",
+      "Home to ARV Tech and the Malaysia-hosted ARV Freight OS."
+    ],
+    [
+      "China",
+      "Yunnan · Shandong",
+      "Regional focus connecting China’s trade networks with Malaysia and ASEAN."
+    ],
+    [
+      "ASEAN",
+      "Connected regional access",
+      "An ecosystem vision bringing Southeast Asian logistics players closer together."
+    ],
+    [
+      "Central Asia",
+      "Kazakhstan · Coming Soon",
+      "A future corridor focus. Expansion remains planned, not an active service."
+    ]
+  ],
+  "modelTitle": "Stronger connections. Shared opportunity.",
+  "models": [
+    [
+      "Local Operating Partners",
+      "Regional market knowledge and on-the-ground coordination, connected through shared technology."
+    ],
+    [
+      "Service Partners",
+      "Logistics and warehouse expertise contributing to a more connected corridor ecosystem."
+    ]
+  ],
+  "selectRegion": "Select a region to explore",
+  "aboutLabel": "ABOUT ARV TECH",
+  "aboutTitle": "Technology with a\ncross-border purpose.",
+  "aboutIntro": "A Malaysian technology company building for a connected region.",
+  "aboutText": "ARV Tech Sdn Bhd is the technology developer behind ARV Freight. Based in Selangor, Malaysia, we are building digital infrastructure that gives logistics players access to regional trade corridors.",
+  "mission": "Our mission",
+  "missionText": "Make cross-border access simpler through connected technology, shared visibility and regional collaboration.",
+  "vision": "Our vision",
+  "visionAbout": "A logistics ecosystem where borders do not limit opportunity.",
+  "valuesTitle": "The principles behind the platform.",
+  "values": [
+    ["Connection", "Bring technology, people and markets closer together."],
+    ["Clarity", "Make complexity easier to understand and act on."],
+    ["Collaboration", "Build lasting value through shared ambition."]
+  ],
+  "leadership": "Our leadership",
+  "leadershipText": "Leadership profiles will be added here.",
+  "leaderName": "[Leadership name]",
+  "leaderRole": "[Position / title]",
+  "photo": "PHOTO PLACEHOLDER",
+  "relationshipTitle": "Technology and operations. Distinct, connected roles.",
+  "relationshipText": "ARV Tech Sdn Bhd develops the technology behind ARV Freight. Its sister company, Arventure Global (M) Sdn Bhd, handles freight and logistics operations. The two are legally separate companies.",
+  "partnerLabel": "BUILD WITH US",
+  "partnerTitle": "A shared vision.\nA stronger ecosystem.",
+  "partnerIntro": "Let’s open the next corridor of opportunity.",
+  "partnerText": "We welcome conversations with technology companies, local operators, service providers and investors who share our ambition for connected cross-border trade.",
+  "partnerTypes": [
+    [
+      "Technology Partner",
+      "Explore integrations, connected solutions and complementary technology."
+    ],
+    [
+      "Local Operating Partner",
+      "Bring regional expertise into a digitally connected corridor ecosystem."
+    ],
+    [
+      "Logistics & Warehouse Service Partner",
+      "Connect your service capabilities with new ecosystem opportunities."
+    ],
+    [
+      "Strategic Investor",
+      "Explore the long-term vision for logistics technology and regional access."
+    ]
+  ],
+  "formTitle": "Start a conversation",
+  "formText": "Tell us a little about your business and how you’d like to collaborate.",
+  "fields": [
+    "Full name",
+    "Company",
+    "Country",
+    "Email address",
+    "Phone number",
+    "Partnership type",
+    "Your message"
+  ],
+  "choose": "Select partnership type",
+  "submit": "Prepare email inquiry",
+  "formNote": "Your inquiry opens in your email application for review and sending.",
+  "draftReady": "Your email draft is ready. Please send it from your email application.",
+  "whatsapp": "Chat on WhatsApp",
+  "emailUs": "Email us",
+  "messagePlaceholder": "Share your partnership interests…",
+  "menu": "Open navigation",
+  "close": "Close navigation"
+}

@@ -1,0 +1,197 @@
+{
+  "nav": ["Utama", "Platform", "Teknologi", "Ekosistem", "Tentang Kami"],
+  "partner": "Jadi Rakan Kami",
+  "tagline": "AKSES GLOBAL SEBAGAI PERKHIDMATAN",
+  "heroTitle": ["Akses Global,", "Disampaikan sebagai", "Perkhidmatan."],
+  "heroText": "Menghubungkan logistik Malaysia, China dan ASEAN melalui satu platform pintar. Dibina untuk dunia yang bergerak bersama.",
+  "explore": "Terokai Platform",
+  "based": "DIBANGUNKAN DI MALAYSIA. TERHUBUNG KE DUNIA.",
+  "scroll": "TEROKAI EKOSISTEM",
+  "active": "Koridor aktif",
+  "soon": "Akan Datang",
+  "mapLabel": "KORIDOR MALAYSIA–CHINA–ASEAN",
+  "hub": "HAB MALAYSIA",
+  "mapCaption": "SATU PLATFORM. RANTAU TERHUBUNG.",
+  "gaasLabel": "MODEL GAAS",
+  "gaasTitle": "Akses membuka kelebihan baharu.",
+  "gaasText": "Global Access-as-a-Service menyediakan teknologi, rangkaian dan keterlihatan untuk pemain logistik melangkaui sempadan.",
+  "steps": [
+    ["Hubungkan", "Sertai ekosistem pemain logistik serantau yang saling terhubung."],
+    ["Akses", "Buka peluang koridor perdagangan melalui satu platform digital."],
+    ["Berkembang", "Luaskan jangkauan dengan infrastruktur dan maklumat bersama."]
+  ],
+  "pillarsLabel": "ASAS TEKNOLOGI KAMI",
+  "pillarsTitle": "Tiga teras. Satu masa depan terhubung.",
+  "pillarsText": "Teknologi khusus dan kepakaran serantau untuk perdagangan rentas sempadan generasi seterusnya.",
+  "pillars": [
+    [
+      "ARV Freight OS",
+      "Sistem operasi digital untuk logistik moden. Satu ruang kerja bagi tempahan, penghantaran dan rangkaian rakan anda.",
+      "Terokai platform"
+    ],
+    [
+      "IoT & Penjejakan Pintar",
+      "Peranti terhubung menyediakan keterlihatan GPS dan suhu kargo dari asal hingga destinasi.",
+      "Terokai teknologi kami"
+    ],
+    [
+      "Ekosistem Koridor",
+      "Kepakaran tempatan. Akses serantau. Rangkaian terhubung merentasi Malaysia, China dan ASEAN.",
+      "Terokai ekosistem"
+    ]
+  ],
+  "stats": ["Koridor perdagangan", "Rakan ekosistem", "Penghantaran dijejak", "Negara terhubung"],
+  "statsNote": "METRIK AKAN DIKEMAS KINI",
+  "engagement": "Industry Engagements & Collaborations",
+  "engagementText": "Ekosistem yang dibina melalui perbincangan bermakna dan aspirasi bersama.",
+  "logo": "RUANG LOGO",
+  "ctaTitle": "Membina tulang belakang digital\nperdagangan rentas sempadan.",
+  "ctaText": "Mari membinanya bersama.",
+  "footerText": "Teknologi yang menghubungkan logistik.\nAkses yang membuka peluang.",
+  "quick": "Terokai",
+  "contact": "Hubungi kami",
+  "registration": "Pendaftaran SSM: [XXXXXXXX-X]",
+  "address": "[Alamat penuh syarikat]\nSelangor, Malaysia",
+  "rights": "Hak cipta terpelihara.",
+  "sisterLink": "Lawati ARV Freight",
+  "linkedIn": "LinkedIn · pautan akan ditambah",
+  "platformLabel": "PLATFORM KAMI",
+  "platformTitle": "ARV Freight OS",
+  "platformIntro": "Satu sistem operasi. Pandangan logistik yang lebih jelas.",
+  "platformText": "Dibangunkan oleh ARV Tech dan dihoskan di Malaysia, ARV Freight OS menyatukan aliran kerja logistik dalam satu ruang digital terhubung.",
+  "modulesLabel": "RUANG KERJA TERHUBUNG",
+  "modulesTitle": "Dibina mengikut pergerakan logistik.",
+  "modules": [
+    ["Tempahan & sebut harga", "Satukan permintaan sebut harga dan aliran tempahan."],
+    ["Penjejakan penghantaran", "Pantau kemajuan penghantaran melalui pandangan operasi bersama."],
+    ["Dokumentasi", "Hubungkan dokumen penghantaran dengan kerja berkaitan."],
+    ["Rangkaian rakan", "Selaraskan urusan dengan individu dan perniagaan dalam rangkaian anda."],
+    [
+      "Papan pemuka analitik",
+      "Gunakan maklumat operasi untuk keputusan perniagaan yang lebih jelas."
+    ]
+  ],
+  "editable": "Modul contoh · boleh diperhalusi",
+  "how": "Daripada hubungan kepada penyelarasan.",
+  "platformSteps": [
+    ["Hubungkan rangkaian anda", "Satukan operasi dan ekosistem anda."],
+    ["Urus aliran kerja", "Selaraskan tempahan, dokumen dan penghantaran."],
+    ["Lihat gambaran menyeluruh", "Akses keterlihatan bersama merentasi koridor perdagangan."]
+  ],
+  "dashboardTitle": "Gambaran operasi",
+  "dashboardBadge": "PRATONTON ILUSTRASI",
+  "dashboardNav": ["Ringkasan", "Penghantaran", "Dokumen", "Rangkaian"],
+  "dashboardStats": ["Penghantaran aktif", "Dalam transit", "Dokumen tersedia"],
+  "dashboardTable": ["Rujukan", "Koridor perdagangan", "Status"],
+  "dashboardRows": [
+    ["DEMO-001", "Malaysia → China", "Dalam transit"],
+    ["DEMO-002", "China → ASEAN", "Ditempah"],
+    ["DEMO-003", "Malaysia → ASEAN", "Dokumentasi"]
+  ],
+  "dashboardNote": "Papan pemuka konsep — data contoh, bukan metrik sebenar.",
+  "techLabel": "KEPINTARAN TERHUBUNG",
+  "techTitle": "Keterlihatan melangkaui sempadan.",
+  "techIntro": "Menghubungkan kargo fizikal dengan maklumat digital.",
+  "techText": "Daripada lokasi hingga keadaan, teknologi kami bertujuan menjadikan logistik lebih jelas, terhubung dan bertanggungjawab.",
+  "iotTitle": "Penjejakan IoT GPS + suhu",
+  "iotText": "Isyarat lokasi dan suhu memberi pasukan logistik pandangan lebih jelas terhadap kargo bergerak. Bagi rantaian sejuk, keterlihatan keadaan menyokong keputusan yang lebih bermaklumat.",
+  "iotTags": ["Lokasi GPS", "Keterlihatan suhu", "Kegunaan rantaian sejuk"],
+  "sealTitle": "sm4rtSeal",
+  "rnd": "Dalam R&D",
+  "sealText": "Penyelidikan meterai pintar kami meneroka integriti dan keterlihatan kargo terhubung. Masih dalam penyelidikan dan pembangunan; belum tersedia secara komersial.",
+  "visionTitle": "Visi logistik terhubung",
+  "visionText": "Peranti, platform dan rakan koridor sebagai satu ekosistem — membentuk gambaran operasi yang lebih menyeluruh.",
+  "diagram": ["Kargo & peranti", "Sambungan selamat", "ARV Freight OS", "Keterlihatan operasi"],
+  "ecoLabel": "EKOSISTEM KORIDOR",
+  "ecoTitle": "Akar tempatan. Jangkauan serantau.",
+  "ecoIntro": "Visi perdagangan Malaysia–China–ASEAN yang terhubung.",
+  "ecoText": "Terokai rantau utama ekosistem koridor kami, dengan Malaysia sebagai hab teknologi dan penyelarasan.",
+  "regions": [
+    [
+      "Malaysia",
+      "Hab teknologi & penyelarasan",
+      "Lokasi ARV Tech dan ARV Freight OS yang dihoskan di Malaysia."
+    ],
+    [
+      "China",
+      "Yunnan · Shandong",
+      "Fokus serantau menghubungkan rangkaian perdagangan China dengan Malaysia dan ASEAN."
+    ],
+    [
+      "ASEAN",
+      "Akses serantau terhubung",
+      "Visi ekosistem yang mendekatkan pemain logistik Asia Tenggara."
+    ],
+    [
+      "Asia Tengah",
+      "Kazakhstan · Akan Datang",
+      "Fokus koridor masa depan. Pengembangan masih dirancang, bukan perkhidmatan aktif."
+    ]
+  ],
+  "modelTitle": "Hubungan lebih kukuh. Peluang bersama.",
+  "models": [
+    [
+      "Rakan Operasi Tempatan",
+      "Pengetahuan pasaran serantau dan penyelarasan tempatan melalui teknologi bersama."
+    ],
+    [
+      "Rakan Perkhidmatan",
+      "Kepakaran logistik dan gudang untuk ekosistem koridor yang lebih terhubung."
+    ]
+  ],
+  "selectRegion": "Pilih rantau untuk diterokai",
+  "aboutLabel": "TENTANG ARV TECH",
+  "aboutTitle": "Teknologi dengan\ntujuan rentas sempadan.",
+  "aboutIntro": "Syarikat teknologi Malaysia untuk rantau yang terhubung.",
+  "aboutText": "ARV Tech Sdn Bhd ialah pembangun teknologi di sebalik ARV Freight. Berpangkalan di Selangor, Malaysia, kami membina infrastruktur digital yang membuka akses koridor perdagangan serantau kepada pemain logistik.",
+  "mission": "Misi kami",
+  "missionText": "Memudahkan akses rentas sempadan melalui teknologi terhubung, keterlihatan bersama dan kerjasama serantau.",
+  "vision": "Visi kami",
+  "visionAbout": "Ekosistem logistik yang tidak membiarkan sempadan mengehadkan peluang.",
+  "valuesTitle": "Prinsip di sebalik platform.",
+  "values": [
+    ["Hubungan", "Merapatkan teknologi, manusia dan pasaran."],
+    ["Kejelasan", "Memudahkan kerumitan untuk difahami dan ditangani."],
+    ["Kerjasama", "Membina nilai berkekalan melalui aspirasi bersama."]
+  ],
+  "leadership": "Kepimpinan kami",
+  "leadershipText": "Profil kepimpinan akan ditambah di sini.",
+  "leaderName": "[Nama pemimpin]",
+  "leaderRole": "[Jawatan]",
+  "photo": "RUANG FOTO",
+  "relationshipTitle": "Teknologi dan operasi. Peranan berbeza, saling terhubung.",
+  "relationshipText": "ARV Tech Sdn Bhd membangunkan teknologi di sebalik ARV Freight. Syarikat saudaranya, Arventure Global (M) Sdn Bhd, mengendalikan operasi pengangkutan dan logistik. Kedua-duanya ialah entiti berasingan dari segi undang-undang.",
+  "partnerLabel": "BINA BERSAMA KAMI",
+  "partnerTitle": "Visi bersama.\nEkosistem lebih kukuh.",
+  "partnerIntro": "Mari membuka koridor peluang seterusnya.",
+  "partnerText": "Kami mengalu-alukan perbincangan dengan syarikat teknologi, pengendali tempatan, penyedia perkhidmatan dan pelabur yang berkongsi aspirasi perdagangan rentas sempadan terhubung.",
+  "partnerTypes": [
+    ["Rakan Teknologi", "Terokai integrasi, penyelesaian terhubung dan teknologi pelengkap."],
+    ["Rakan Operasi Tempatan", "Sumbangkan kepakaran serantau kepada ekosistem koridor digital."],
+    [
+      "Rakan Logistik & Perkhidmatan Gudang",
+      "Hubungkan keupayaan perkhidmatan anda dengan peluang ekosistem baharu."
+    ],
+    ["Pelabur Strategik", "Terokai visi jangka panjang teknologi logistik dan akses serantau."]
+  ],
+  "formTitle": "Mulakan perbincangan",
+  "formText": "Kongsikan perniagaan anda dan bentuk kerjasama yang diingini.",
+  "fields": [
+    "Nama penuh",
+    "Syarikat",
+    "Negara",
+    "Alamat e-mel",
+    "Nombor telefon",
+    "Jenis kerjasama",
+    "Mesej anda"
+  ],
+  "choose": "Pilih jenis kerjasama",
+  "submit": "Sediakan pertanyaan e-mel",
+  "formNote": "Pertanyaan dibuka dalam aplikasi e-mel anda untuk disemak dan dihantar.",
+  "draftReady": "Draf e-mel anda tersedia. Sila hantar melalui aplikasi e-mel anda.",
+  "whatsapp": "Hubungi melalui WhatsApp",
+  "emailUs": "E-mel kami",
+  "messagePlaceholder": "Kongsikan minat kerjasama anda…",
+  "menu": "Buka navigasi",
+  "close": "Tutup navigasi"
+}
