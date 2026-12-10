@@ -2,6 +2,19 @@ import { useState } from "react";
 import dots from "@/data/map-dots.json";
 import { useLanguage } from "./language";
 import { Button } from "@/components/ui/button";
+import { d } from "@/lib/motion";
+const routes = [
+  "M626 312 Q535 188 660 158",
+  "M626 312 Q690 248 718 332",
+  "M660 158 Q785 169 718 332",
+];
+const particles = [
+  { path: routes[0], dur: "5s", begin: "0s", r: 3 },
+  { path: routes[0], dur: "5s", begin: "2.5s", r: 2, reverse: true },
+  { path: routes[1], dur: "4s", begin: "0.6s", r: 3 },
+  { path: routes[2], dur: "6s", begin: "1.2s", r: 2.5 },
+  { path: routes[2], dur: "6s", begin: "4s", r: 2, reverse: true },
+];
 const locations = [
   { x: 626, y: 312 },
   { x: 660, y: 158 },
@@ -33,20 +46,37 @@ export function TradeMap({ interactive = false }: { interactive?: boolean }) {
           <path d="M626 312 Q535 188 660 158 M626 312 Q690 248 718 332 M660 158 Q785 169 718 332" />
         </g>
         <g className="map-routes">
-          <path d="M626 312 Q535 188 660 158" />
-          <path d="M626 312 Q690 248 718 332" />
-          <path d="M660 158 Q785 169 718 332" />
+          {routes.map((r, i) => (
+            <path key={r} className="route-draw" pathLength={1} d={r} style={d(300 + i * 250)} />
+          ))}
           <path className="future-route" d="M626 312 Q415 262 475 127" />
         </g>
-        <circle className="route-particle" r="3">
-          <animateMotion dur="5s" repeatCount="indefinite" path="M626 312 Q535 188 660 158" />
-        </circle>
-        <circle className="route-particle" r="3">
-          <animateMotion dur="4s" repeatCount="indefinite" path="M626 312 Q690 248 718 332" />
+        {particles.map((p, i) => (
+          <circle key={i} className="route-particle" r={p.r}>
+            <animateMotion
+              dur={p.dur}
+              begin={p.begin}
+              repeatCount="indefinite"
+              path={p.path}
+              keyPoints={p.reverse ? "1;0" : "0;1"}
+              keyTimes="0;1"
+              calcMode="linear"
+            />
+          </circle>
+        ))}
+        <circle className="route-particle future-particle" r="2">
+          <animateMotion dur="7s" repeatCount="indefinite" path="M626 312 Q415 262 475 127" />
         </circle>
         {locations.map((loc, i) => (
           <g key={i} className={i === 3 ? "future-node" : "map-node"}>
             <circle cx={loc.x} cy={loc.y} r={i === 0 ? 19 : 11} className="node-ring" />
+            <circle
+              cx={loc.x}
+              cy={loc.y}
+              r={i === 0 ? 19 : 11}
+              className="node-ping"
+              style={d(i * 600)}
+            />
             <circle cx={loc.x} cy={loc.y} r={i === 0 ? 6 : 4} />
             <text x={loc.x + (i === 0 ? -85 : 15)} y={loc.y + (i === 0 ? 38 : -8)}>
               {t.regions[i]?.[0]?.toUpperCase()}
@@ -95,7 +125,7 @@ export function TradeMap({ interactive = false }: { interactive?: boolean }) {
               </Button>
             ))}
           </div>
-          <div className="region-detail">
+          <div className="region-detail" key={selected}>
             <span className="eyebrow">{t.regions[selected]?.[1]}</span>
             <h3>{t.regions[selected]?.[0]}</h3>
             <p>{t.regions[selected]?.[2]}</p>

@@ -14,6 +14,7 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { LanguageProvider } from "@/components/site/language";
 import { Header, Footer } from "@/components/site/shell";
+import { PointerEffects, ScrollProgress } from "@/components/site/effects";
 
 function NotFoundComponent() {
   return (
@@ -86,13 +87,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "ARV Tech Sdn Bhd" },
       {
         name: "description",
-        content: "Global Access-as-a-Service. Malaysian technology connecting regional logistics.",
+        content:
+          "Integrated logistics & technology ecosystem company. Connecting Trade. Empowering Logistics. Driving Innovation.",
       },
       { name: "author", content: "ARV Tech Sdn Bhd" },
       { property: "og:title", content: "ARV Tech Sdn Bhd" },
       {
         property: "og:description",
-        content: "Technology that connects logistics across Malaysia, China and ASEAN.",
+        content:
+          "Integrated logistics and technology ecosystem connecting Malaysia, China, ASEAN and Central Asia.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -107,7 +110,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap",
       },
     ],
   }),
@@ -137,6 +140,8 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       <LanguageProvider>
+        <ScrollProgress />
+        <PointerEffects />
         <Header />
         <Outlet />
         <Footer />

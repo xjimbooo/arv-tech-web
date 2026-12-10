@@ -4,8 +4,8 @@ import { pageHead } from "@/lib/page-head";
 export const Route = createFileRoute("/platform")({
   head: () =>
     pageHead(
-      "ARV Freight OS",
-      "Explore ARV Freight OS, the Malaysia-hosted digital operating system connecting logistics workflows and partner networks.",
+      "ARV Freight — AI Freight Management System",
+      "ARV Freight is an agentic AI SaaS freight management system for forwarders, importers, exporters and logistics stakeholders.",
     ),
   component: PlatformPage,
 });

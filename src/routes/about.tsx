@@ -5,7 +5,7 @@ export const Route = createFileRoute("/about")({
   head: () =>
     pageHead(
       "About ARV Tech",
-      "Meet ARV Tech Sdn Bhd, a Malaysian technology company building digital infrastructure for cross-border trade.",
+      "Meet ARV Tech Sdn. Bhd. — our vision, mission, values, corporate commitment and leadership team.",
     ),
   component: AboutPage,
 });

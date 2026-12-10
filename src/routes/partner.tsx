@@ -5,7 +5,7 @@ export const Route = createFileRoute("/partner")({
   head: () =>
     pageHead(
       "Partner With ARV Tech",
-      "Explore technology, operating, logistics and investment partnerships with ARV Tech. Start a conversation with our team.",
+      "Explore logistics, technology, international and institutional partnerships with ARV Tech. Start a conversation with our team.",
     ),
   component: PartnerPage,
 });

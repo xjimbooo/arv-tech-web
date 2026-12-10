@@ -14,6 +14,7 @@ import { Route as AboutRouteImport } from './routes/about'
 import { Route as EcosystemRouteImport } from './routes/ecosystem'
 import { Route as PartnerRouteImport } from './routes/partner'
 import { Route as PlatformRouteImport } from './routes/platform'
+import { Route as SolutionsRouteImport } from './routes/solutions'
 import { Route as TechnologyRouteImport } from './routes/technology'
 
 const IndexRoute = IndexRouteImport.update({
@@ -41,6 +42,11 @@ const PlatformRoute = PlatformRouteImport.update({
   path: '/platform',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SolutionsRoute = SolutionsRouteImport.update({
+  id: '/solutions',
+  path: '/solutions',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TechnologyRoute = TechnologyRouteImport.update({
   id: '/technology',
   path: '/technology',
@@ -53,6 +59,7 @@ export interface FileRoutesByFullPath {
   '/ecosystem': typeof EcosystemRoute
   '/partner': typeof PartnerRoute
   '/platform': typeof PlatformRoute
+  '/solutions': typeof SolutionsRoute
   '/technology': typeof TechnologyRoute
 }
 export interface FileRoutesByTo {
@@ -61,6 +68,7 @@ export interface FileRoutesByTo {
   '/ecosystem': typeof EcosystemRoute
   '/partner': typeof PartnerRoute
   '/platform': typeof PlatformRoute
+  '/solutions': typeof SolutionsRoute
   '/technology': typeof TechnologyRoute
 }
 export interface FileRoutesById {
@@ -70,14 +78,28 @@ export interface FileRoutesById {
   '/ecosystem': typeof EcosystemRoute
   '/partner': typeof PartnerRoute
   '/platform': typeof PlatformRoute
+  '/solutions': typeof SolutionsRoute
   '/technology': typeof TechnologyRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
-    '/' | '/about' | '/ecosystem' | '/partner' | '/platform' | '/technology'
+    | '/'
+    | '/about'
+    | '/ecosystem'
+    | '/partner'
+    | '/platform'
+    | '/solutions'
+    | '/technology'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/about' | '/ecosystem' | '/partner' | '/platform' | '/technology'
+  to:
+    | '/'
+    | '/about'
+    | '/ecosystem'
+    | '/partner'
+    | '/platform'
+    | '/solutions'
+    | '/technology'
   id:
     | '__root__'
     | '/'
@@ -85,6 +107,7 @@ export interface FileRouteTypes {
     | '/ecosystem'
     | '/partner'
     | '/platform'
+    | '/solutions'
     | '/technology'
   fileRoutesById: FileRoutesById
 }
@@ -94,6 +117,7 @@ export interface RootRouteChildren {
   EcosystemRoute: typeof EcosystemRoute
   PartnerRoute: typeof PartnerRoute
   PlatformRoute: typeof PlatformRoute
+  SolutionsRoute: typeof SolutionsRoute
   TechnologyRoute: typeof TechnologyRoute
 }
 
@@ -134,6 +158,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PlatformRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/solutions': {
+      id: '/solutions'
+      path: '/solutions'
+      fullPath: '/solutions'
+      preLoaderRoute: typeof SolutionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/technology': {
       id: '/technology'
       path: '/technology'
@@ -150,6 +181,7 @@ const rootRouteChildren: RootRouteChildren = {
   EcosystemRoute: EcosystemRoute,
   PartnerRoute: PartnerRoute,
   PlatformRoute: PlatformRoute,
+  SolutionsRoute: SolutionsRoute,
   TechnologyRoute: TechnologyRoute,
 }
 export const routeTree = rootRouteImport

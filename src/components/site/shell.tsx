@@ -3,7 +3,14 @@ import { useState } from "react";
 import { ArrowUpRight, Menu, X, MessageCircle, Linkedin, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "./language";
-export const paths = ["/", "/platform", "/technology", "/ecosystem", "/about"] as const;
+export const paths = [
+  "/",
+  "/solutions",
+  "/platform",
+  "/technology",
+  "/ecosystem",
+  "/about",
+] as const;
 import { CONTACT_EMAIL, WHATSAPP_URL } from "@/lib/contact";
 export { CONTACT_EMAIL, WHATSAPP_URL } from "@/lib/contact";
 export function Brand() {
@@ -133,7 +140,7 @@ export function Footer() {
           <span>© 2026 ARV Tech Sdn Bhd. {t.rights}</span>
           <span>{t.registration}</span>
           <span className="footer-location">
-            <i /> Selangor, Malaysia
+            <i /> Kuala Lumpur, Malaysia
           </span>
         </div>
       </footer>
@@ -157,7 +164,7 @@ export function CallToAction() {
     <section className="cta-band">
       <div className="container cta-inner">
         <div>
-          <span className="eyebrow">ARV TECH · GLOBAL ACCESS-AS-A-SERVICE</span>
+          <span className="eyebrow">ARV TECH · {t.tagline}</span>
           <h2 className="preserve-lines">{t.ctaTitle}</h2>
           <p>{t.ctaText}</p>
         </div>

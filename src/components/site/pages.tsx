@@ -1,60 +1,157 @@
-import { useState, type FormEvent } from "react";
+import { useRef, useState, type CSSProperties, type FormEvent, type ReactNode } from "react";
+import { useInView } from "framer-motion";
 import { Link } from "@tanstack/react-router";
 import {
+  Anchor,
+  ArrowDown,
+  ArrowLeftRight,
   ArrowRight,
   ArrowUpRight,
-  ArrowDown,
-  Network,
-  Cpu,
-  Globe2,
-  Layers3,
-  Satellite,
-  MapPin,
-  Thermometer,
-  ShieldCheck,
-  Radio,
-  FileText,
   BarChart3,
-  Package,
-  Users,
-  Workflow,
-  UserRound,
-  Mail,
-  MessageCircle,
+  Boxes,
+  Bot,
+  BrainCircuit,
+  Calculator,
+  CalendarCheck,
+  Check,
   CheckCircle2,
   ChevronRight,
+  Construction,
+  Contact,
+  Cpu,
+  DatabaseBackup,
+  Factory,
+  FileCheck2,
+  FileText,
+  Fingerprint,
+  Globe2,
+  Handshake,
+  House,
+  KeyRound,
+  Landmark,
+  Layers3,
+  Lock,
+  Mail,
+  MapPinned,
+  MessageCircle,
+  MessagesSquare,
+  Network,
+  Package,
+  Plane,
+  Radio,
+  Receipt,
+  Satellite,
+  ScrollText,
+  Share2,
+  ShieldCheck,
+  Ship,
+  Sparkles,
+  Store,
+  Thermometer,
+  Truck,
+  Unplug,
+  Users,
+  Warehouse,
+  Workflow,
+  X,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "./language";
 import { TradeMap } from "./trade-map";
 import { CallToAction, CONTACT_EMAIL, WHATSAPP_URL } from "./shell";
 import { PageIntro, Reveal, SectionHeading } from "./sections";
+import { d } from "@/lib/motion";
+import { CountUp, Marquee, ScrambleText } from "./effects";
 import { createInquiryEmail } from "@/lib/contact";
-const pillarIcons = [Layers3, Satellite, Globe2];
-const pillarPaths = ["/platform", "/technology", "/ecosystem"] as const;
+
+const pillarIcons = [Cpu, Ship, Boxes];
+const pillarPaths = ["/technology", "/solutions", "/solutions"] as const;
+const serviceIcons = [
+  Ship,
+  Plane,
+  ArrowLeftRight,
+  FileCheck2,
+  Truck,
+  Warehouse,
+  Share2,
+  Construction,
+  House,
+  Globe2,
+];
+const chainIcons = [Factory, Ship, Anchor, Warehouse, Truck, Store];
+const moduleIcons = [Workflow, FileCheck2, Landmark, Calculator, MessagesSquare, BarChart3];
+const suiteIcons = [
+  FileText,
+  Receipt,
+  CalendarCheck,
+  MapPinned,
+  Calculator,
+  Warehouse,
+  Contact,
+  BarChart3,
+];
+const workflowIcons = [
+  FileText,
+  CalendarCheck,
+  FileCheck2,
+  Landmark,
+  Ship,
+  Truck,
+  Receipt,
+  BarChart3,
+];
+const securityIcons = [KeyRound, Lock, ScrollText, DatabaseBackup, Fingerprint];
+const ARV_FREIGHT_URL = "https://www.arvfreight.com";
+const trackIcons = [Globe2, Handshake, Users];
+const partnerGroupIcons = [Truck, Cpu, Globe2, Landmark];
+const commitmentIcons = [ShieldCheck, FileCheck2, ShieldCheck, BrainCircuit, Globe2];
+const team = [
+  { name: "Zyta Sahid", photo: "/team/zyta-sahid.jpg" },
+  { name: "Hazim Hasbullah", photo: "/team/hazim-hasbullah.jpg" },
+  { name: "Syed Putra", photo: "/team/syed-putra.jpg" },
+  { name: "Noor Adzlin", photo: "/team/noor-adzlin.jpg" },
+];
+
 export function HomePage() {
   const { t } = useLanguage();
   return (
     <main>
-      <section className="home-hero grid-texture">
+      <section className="home-hero grid-texture animated-grid">
+        <div className="hero-aurora" aria-hidden />
         <div className="hero-map">
           <TradeMap />
+          <div className="map-scan" aria-hidden />
+          <div className="hud" aria-hidden>
+            {t.hud.map((line, i) => (
+              <span key={line} className={`hud-chip hud-chip-${i}`} style={d(900 + i * 220)}>
+                <i />
+                {line}
+              </span>
+            ))}
+          </div>
         </div>
         <div className="container hero-content">
-          <Reveal>
-            <span className="eyebrow">
+          <div>
+            <span className="eyebrow enter" style={d(0)}>
               <i />
-              {t.tagline}
+              <ScrambleText text={t.tagline} />
             </span>
             <h1>
               {t.heroTitle.map((line, i) => (
-                <span key={line} className={i === 2 ? "accent-heading" : ""}>
-                  {line}
+                <span key={line} className="line-mask">
+                  <span
+                    className={`line-rise ${i === 2 ? "accent-heading" : ""}`}
+                    style={d(120 + i * 130)}
+                  >
+                    {line}
+                  </span>
                 </span>
               ))}
             </h1>
-            <p>{t.heroText}</p>
-            <div className="hero-buttons">
+            <p className="enter" style={d(560)}>
+              {t.heroText}
+            </p>
+            <div className="hero-buttons enter" style={d(680)}>
               <Button asChild size="lg">
                 <Link to="/partner">
                   {t.partner}
@@ -62,21 +159,21 @@ export function HomePage() {
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg">
-                <Link to="/platform">
+                <Link to="/solutions">
                   {t.explore}
                   <ArrowRight />
                 </Link>
               </Button>
             </div>
-            <div className="hero-origin">
+            <div className="hero-origin enter" style={d(800)}>
               <span className="origin-mark">MY</span>
               {t.based}
             </div>
-          </Reveal>
+          </div>
         </div>
         <div className="container hero-bottom">
           <a href="#gaas">
-            <ArrowDown size={15} />
+            <ArrowDown size={15} className="bob" />
             {t.scroll}
           </a>
           <span>
@@ -85,6 +182,13 @@ export function HomePage() {
           </span>
         </div>
       </section>
+      <Marquee
+        items={[
+          ...t.services.map((s) => s[0] ?? ""),
+          ...t.tracks.map((s) => s[1] ?? ""),
+          ...t.regions.map((r) => r[0] ?? ""),
+        ]}
+      />
       <section id="gaas" className="section gaas-section">
         <div className="container">
           <Reveal>
@@ -92,9 +196,9 @@ export function HomePage() {
           </Reveal>
           <div className="steps-grid">
             {t.steps.map((s, i) => {
-              const Icon = [Network, Globe2, ArrowUpRight][i] ?? Network;
+              const Icon = [Unplug, Cpu, Network][i] ?? Network;
               return (
-                <Reveal key={s[0]} className="step">
+                <Reveal key={s[0]} className="step" delay={i * 0.12}>
                   <div className="step-top">
                     <span className="step-icon">
                       <Icon />
@@ -119,11 +223,11 @@ export function HomePage() {
             {t.pillars.map((p, i) => {
               const Icon = pillarIcons[i] ?? Layers3;
               return (
-                <Reveal key={p[0]}>
-                  <Link to={pillarPaths[i] ?? "/platform"} className="pillar-card">
+                <Reveal key={p[0]} delay={i * 0.12}>
+                  <Link to={pillarPaths[i] ?? "/solutions"} className="pillar-card spotlight">
                     <div className="pillar-top">
                       <Icon />
-                      <span>0{i + 1}</span>
+                      <span>LAYER 0{i + 1}</span>
                     </div>
                     <div className={`pillar-visual pillar-visual-${i}`}>
                       <Icon />
@@ -147,13 +251,14 @@ export function HomePage() {
       <section className="stats-band">
         <div className="container stats-grid">
           {t.stats.map((s) => (
-            <div key={s}>
-              <strong>[X]</strong>
-              <span>{s}</span>
+            <div key={s[1]}>
+              <strong>
+                <CountUp value={Number(s[0])} />
+              </strong>
+              <span>{s[1]}</span>
             </div>
           ))}
         </div>
-        <div className="stats-note">{t.statsNote}</div>
       </section>
       <section className="section engagement-section">
         <div className="container">
@@ -172,17 +277,117 @@ export function HomePage() {
     </main>
   );
 }
+
+function SupplyChain() {
+  const { t } = useLanguage();
+  return (
+    <Reveal className="chain">
+      <div className="chain-layer">
+        <span>{t.chainLayer}</span>
+      </div>
+      <div className="chain-track">
+        <div className="chain-line" aria-hidden>
+          <i />
+        </div>
+        {t.chainStages.map((s, i) => {
+          const Icon = chainIcons[i] ?? Package;
+          return (
+            <div className="chain-stage" key={s} style={d(i * 400)}>
+              <span className="chain-node">
+                <Icon />
+              </span>
+              <strong>{s}</strong>
+            </div>
+          );
+        })}
+      </div>
+    </Reveal>
+  );
+}
+
+export function SolutionsPage() {
+  const { t } = useLanguage();
+  return (
+    <main>
+      <PageIntro
+        label={t.solutionsLabel}
+        title={t.solutionsTitle}
+        intro={t.solutionsIntro}
+        text={t.solutionsText}
+      />
+      <section className="section">
+        <div className="container services-layout">
+          <div>
+            <Reveal>
+              <SectionHeading label={t.servicesLabel} title={t.servicesTitle} />
+            </Reveal>
+            <div className="service-grid">
+              {t.services.map((s, i) => {
+                const Icon = serviceIcons[i] ?? Package;
+                return (
+                  <Reveal key={s[0]} className="service-tile spotlight" delay={(i % 4) * 0.06}>
+                    <span className="service-icon">
+                      <Icon />
+                    </span>
+                    <div>
+                      <h3>{s[0]}</h3>
+                      <span>{s[1]}</span>
+                    </div>
+                  </Reveal>
+                );
+              })}
+            </div>
+          </div>
+          <Reveal className="model-card" delay={0.15}>
+            <span className="eyebrow">
+              <i />
+              {t.modelLabel}
+            </span>
+            <h3>{t.modelHeading}</h3>
+            <p>{t.modelText}</p>
+            <p className="model-note">{t.modelNote}</p>
+          </Reveal>
+        </div>
+      </section>
+      <section className="section alternate-band">
+        <div className="container">
+          <Reveal>
+            <SectionHeading label={t.chainLabel} title={t.chainTitle} text={t.chainText} />
+          </Reveal>
+          <SupplyChain />
+          <div className="capability-list">
+            {t.chainCapabilities.map((c, i) => (
+              <Reveal key={c} delay={i * 0.05}>
+                <CheckCircle2 size={16} />
+                <span>{c}</span>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+      <CallToAction />
+    </main>
+  );
+}
+
 function Dashboard() {
   const { t } = useLanguage();
   return (
-    <div className="dashboard">
+    <div className="dashboard spotlight">
       <aside>
         <strong>
-          ARV<span> FREIGHT OS</span>
+          ARV<span> FREIGHT</span>
         </strong>
         {t.dashboardNav.map((n, i) => (
           <span key={n} className={i === 0 ? "selected" : ""}>
-            {i === 0 ? <BarChart3 size={16} /> : <Layers3 size={16} />} {n}
+            {i === 0 ? (
+              <BarChart3 size={16} />
+            ) : i === 3 ? (
+              <BrainCircuit size={16} />
+            ) : (
+              <Layers3 size={16} />
+            )}{" "}
+            {n}
           </span>
         ))}
       </aside>
@@ -196,7 +401,9 @@ function Dashboard() {
             <div key={n}>
               <span>{n}</span>
               <strong>—</strong>
-              <div className="mini-chart" />
+              <svg className="mini-chart" viewBox="0 0 70 30" aria-hidden>
+                <polyline pathLength={1} points="0,26 10,22 20,24 30,15 40,18 50,9 60,12 70,3" />
+              </svg>
             </div>
           ))}
         </div>
@@ -225,9 +432,76 @@ function Dashboard() {
     </div>
   );
 }
+
+function AgentHub() {
+  const { t } = useLanguage();
+  return (
+    <Reveal className="agent-hub" delay={0.1}>
+      <div className="agent-orbit" aria-hidden />
+      <div className="agent-core">
+        <BrainCircuit />
+        <strong>{t.platformSteps[2]?.[0]}</strong>
+      </div>
+      {t.modules.map((m, i) => {
+        const Icon = moduleIcons[i] ?? Cpu;
+        return (
+          <span
+            key={m[0]}
+            className="agent-node"
+            style={{ ...d(i * 300), "--a": `${i * 60 - 90}deg` } as CSSProperties}
+            title={m[0]}
+          >
+            <Icon />
+          </span>
+        );
+      })}
+    </Reveal>
+  );
+}
+
+function PlayInView({ className, children }: { className: string; children: ReactNode }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const inView = useInView(ref, { once: true, margin: "-80px" });
+  return (
+    <div ref={ref} className={`${className} play-gate${inView ? " is-playing" : ""}`}>
+      {children}
+    </div>
+  );
+}
+
+function LunaChat() {
+  const { t } = useLanguage();
+  return (
+    <Reveal delay={0.1}>
+      <PlayInView className="luna-chat spotlight">
+        <div className="luna-head">
+          <span className="luna-avatar">
+            <Sparkles size={18} />
+          </span>
+          <div>
+            <strong>Luna AI</strong>
+            <small>{t.lunaStatus}</small>
+          </div>
+        </div>
+        <p className="luna-bubble luna-user" style={d(300)}>
+          {t.lunaChat[0]}
+        </p>
+        <div className="luna-typing" style={d(900)} aria-hidden>
+          <i />
+          <i />
+          <i />
+        </div>
+        <p className="luna-bubble luna-bot" style={d(1900)}>
+          {t.lunaChat[1]}
+        </p>
+        <small className="luna-note">{t.lunaNote}</small>
+      </PlayInView>
+    </Reveal>
+  );
+}
+
 export function PlatformPage() {
   const { t } = useLanguage();
-  const icons = [Package, MapPin, FileText, Users, BarChart3];
   return (
     <main>
       <PageIntro
@@ -237,22 +511,247 @@ export function PlatformPage() {
         text={t.platformText}
       />
       <section className="container dashboard-section">
+        <div className="platform-actions">
+          <Button asChild size="lg">
+            <a href={ARV_FREIGHT_URL} target="_blank" rel="noreferrer">
+              {t.platformLinks[0]} <ArrowUpRight size={17} />
+            </a>
+          </Button>
+          <Button asChild variant="outline" size="lg">
+            <Link to="/partner">
+              {t.platformLinks[1]} <ArrowRight size={17} />
+            </Link>
+          </Button>
+          <ul className="platform-perks">
+            {t.platformPerks.map((p) => (
+              <li key={p}>
+                <CheckCircle2 size={14} /> {p}
+              </li>
+            ))}
+          </ul>
+        </div>
         <Reveal>
           <Dashboard />
         </Reveal>
       </section>
+
       <section className="section">
         <div className="container">
-          <SectionHeading label={t.modulesLabel} title={t.modulesTitle} />
+          <SectionHeading label={t.switchLabel} title={t.switchTitle} text={t.switchText} />
+          <div className="compare">
+            <Reveal className="compare-card compare-before">
+              <span className="eyebrow">{t.beforeLabel}</span>
+              <ul>
+                {t.before.map((b) => (
+                  <li key={b[0]}>
+                    <X size={15} />
+                    <div>
+                      <strong>{b[0]}</strong>
+                      <span>{b[1]}</span>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </Reveal>
+            <div className="compare-arrow" aria-hidden>
+              <ArrowRight />
+            </div>
+            <Reveal className="compare-card compare-after spotlight" delay={0.15}>
+              <span className="eyebrow">{t.afterLabel}</span>
+              <PlayInView className="after-list">
+                <ul>
+                  {t.after.map((a, i) => (
+                    <li key={a} style={d(i * 120)}>
+                      <Check size={15} />
+                      <strong>{a}</strong>
+                    </li>
+                  ))}
+                </ul>
+              </PlayInView>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+      <section className="section alternate-band">
+        <div className="container">
+          <SectionHeading label={t.suiteLabel} title={t.suiteTitle} text={t.suiteText} />
+          <div className="suite-grid">
+            {t.suite.map((m, i) => {
+              const Icon = suiteIcons[i] ?? Package;
+              return (
+                <Reveal className="suite-card spotlight" key={m[0]} delay={(i % 4) * 0.08}>
+                  <span className="service-icon">
+                    <Icon size={20} />
+                  </span>
+                  <h3>{m[0]}</h3>
+                  <p>{m[1]}</p>
+                </Reveal>
+              );
+            })}
+          </div>
+          <div className="luna-layout">
+            <div>
+              <SectionHeading label={t.lunaLabel} title={t.lunaTitle} text={t.lunaText} />
+              <ul className="mission-list">
+                {t.lunaPoints.map((p) => (
+                  <li key={p}>
+                    <ChevronRight size={15} />
+                    {p}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <LunaChat />
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <SectionHeading label={t.modulesLabel} title={t.modulesTitle} text={t.modulesText} />
           <div className="module-grid">
             {t.modules.map((m, i) => {
-              const Icon = icons[i] ?? Package;
+              const Icon = moduleIcons[i] ?? Bot;
               return (
-                <Reveal className="info-card" key={m[0]}>
+                <Reveal className="info-card agent-card spotlight" key={m[0]} delay={(i % 3) * 0.1}>
+                  <span className="agent-status">
+                    <i /> {t.agentStatus}
+                  </span>
                   <Icon />
                   <h3>{m[0]}</h3>
                   <p>{m[1]}</p>
-                  <small>{t.editable}</small>
+                </Reveal>
+              );
+            })}
+          </div>
+          <div className="capabilities">
+            <span className="eyebrow">{t.capabilitiesLabel}</span>
+            <div className="tags">
+              {t.capabilities.map((c) => (
+                <span key={c}>
+                  <Sparkles size={12} /> {c}
+                </span>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section alternate-band">
+        <div className="container hub-layout">
+          <div>
+            <SectionHeading title={t.how} />
+            <div className="hub-steps">
+              {t.platformSteps.map((s, i) => (
+                <Reveal className="step" key={s[0]} delay={i * 0.12}>
+                  <span className="step-number">0{i + 1}</span>
+                  <h3>{s[0]}</h3>
+                  <p>{s[1]}</p>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+          <AgentHub />
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <SectionHeading label={t.workflowLabel} title={t.workflowTitle} text={t.workflowText} />
+          <div className="chain chain-eight">
+            <div className="chain-track">
+              <div className="chain-line" aria-hidden>
+                <i />
+              </div>
+              {t.workflowStages.map((s, i) => {
+                const Icon = workflowIcons[i] ?? Package;
+                return (
+                  <div className="chain-stage" key={s} style={d(i * 300)}>
+                    <span className="chain-node" style={d(i * 600)}>
+                      <Icon />
+                    </span>
+                    <small className="stage-step">0{i + 1}</small>
+                    <strong>{s}</strong>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section alternate-band">
+        <div className="container audience-layout">
+          <div>
+            <SectionHeading label={t.audienceLabel} title={t.audienceTitle} text={t.audienceText} />
+            <div className="audience-list">
+              {t.audiences.map((a, i) => (
+                <Reveal className="audience-chip" key={a} delay={i * 0.06}>
+                  <span>0{i + 1}</span>
+                  {a}
+                </Reveal>
+              ))}
+            </div>
+          </div>
+          <div>
+            <SectionHeading label={t.securityLabel} title={t.securityTitle} />
+            <div className="security-list">
+              {t.security.map((s, i) => {
+                const Icon = securityIcons[i] ?? ShieldCheck;
+                return (
+                  <Reveal className="security-row spotlight" key={s[0]} delay={i * 0.08}>
+                    <Icon size={20} />
+                    <div>
+                      <strong>{s[0]}</strong>
+                      <span>{s[1]}</span>
+                    </div>
+                  </Reveal>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      </section>
+      <CallToAction />
+    </main>
+  );
+}
+
+export function TechnologyPage() {
+  const { t } = useLanguage();
+  return (
+    <main>
+      <PageIntro label={t.techLabel} title={t.techTitle} intro={t.techIntro} text={t.techText} />
+      <section className="section">
+        <div className="container">
+          <Reveal>
+            <SectionHeading label={t.tracksLabel} title={t.tracksTitle} />
+          </Reveal>
+          <div className="tags focus-tags">
+            {t.techFocus.map((tag) => (
+              <span key={tag}>
+                <Cpu size={14} />
+                {tag}
+              </span>
+            ))}
+          </div>
+          <div className="track-grid">
+            {t.tracks.map((tr, i) => {
+              const Icon = trackIcons[i] ?? Cpu;
+              return (
+                <Reveal
+                  key={tr[1]}
+                  className={`track-card spotlight ${i === 0 ? "track-primary" : ""}`}
+                  delay={i * 0.1}
+                >
+                  <span className="eyebrow">{tr[0]}</span>
+                  <h3>
+                    <Icon />
+                    {tr[1]}
+                  </h3>
+                  <p>{tr[2]}</p>
+                  <span className="track-badge">{tr[3]}</span>
                 </Reveal>
               );
             })}
@@ -261,90 +760,70 @@ export function PlatformPage() {
       </section>
       <section className="section alternate-band">
         <div className="container">
-          <SectionHeading title={t.how} />
-          <div className="steps-grid">
-            {t.platformSteps.map((s, i) => (
-              <div className="step" key={s[0]}>
-                <span className="step-number">0{i + 1}</span>
-                <h3>{s[0]}</h3>
-                <p>{s[1]}</p>
+          <Reveal>
+            <SectionHeading label={t.rndLabel} title={t.rndTitle} text={t.rndText} />
+          </Reveal>
+          <div className="tech-grid">
+            <Reveal className="tech-diagram spotlight">
+              <div className="satellite-node">
+                <Satellite size={40} />
+                <span>GPS / IoT</span>
               </div>
-            ))}
-          </div>
-        </div>
-      </section>
-      <CallToAction />
-    </main>
-  );
-}
-export function TechnologyPage() {
-  const { t } = useLanguage();
-  return (
-    <main>
-      <PageIntro label={t.techLabel} title={t.techTitle} intro={t.techIntro} text={t.techText} />
-      <section className="section">
-        <div className="container tech-grid">
-          <Reveal className="tech-diagram">
-            <div className="satellite-node">
-              <Satellite size={40} />
-              <span>GPS / IoT</span>
-            </div>
-            <div className="signal-line" />
-            <div className="cargo-node">
-              <Package size={66} />
-              <span className="temperature">
-                <Thermometer size={17} /> {t.iotTags[1]}
-              </span>
-            </div>
-            <div className="signal-line" />
-            <div className="platform-node">
-              <Cpu size={32} />
-              <span>ARV Freight OS</span>
-            </div>
-          </Reveal>
-          <Reveal>
-            <span className="eyebrow">01 / IoT</span>
-            <h2>{t.iotTitle}</h2>
-            <p>{t.iotText}</p>
-            <div className="tags">
-              {t.iotTags.map((tag) => (
-                <span key={tag}>
-                  <CheckCircle2 size={14} />
-                  {tag}
+              <div className="signal-line" />
+              <div className="cargo-node">
+                <Package size={66} />
+                <span className="temperature">
+                  <Thermometer size={17} /> {t.iotTags[1]}
                 </span>
-              ))}
-            </div>
-          </Reveal>
-        </div>
-      </section>
-      <section className="section alternate-band">
-        <div className="container tech-grid">
-          <Reveal>
-            <span className="eyebrow">02 / sm4rtSeal</span>
-            <h2>
-              {t.sealTitle} <span className="badge violet-badge">{t.rnd}</span>
-            </h2>
-            <p>{t.sealText}</p>
-          </Reveal>
-          <Reveal className="seal-diagram">
-            <div className="seal-ring">
-              <ShieldCheck size={68} />
-              <Radio size={25} />
-            </div>
-            <span className="badge violet-badge">{t.rnd}</span>
-          </Reveal>
+              </div>
+              <div className="signal-line" />
+              <div className="platform-node">
+                <Cpu size={32} />
+                <span>ARV Freight</span>
+              </div>
+            </Reveal>
+            <Reveal>
+              <span className="eyebrow">R&amp;D / IoT</span>
+              <h2>{t.iotTitle}</h2>
+              <p>{t.iotText}</p>
+              <div className="tags">
+                {t.iotTags.map((tag) => (
+                  <span key={tag}>
+                    <CheckCircle2 size={14} />
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </Reveal>
+          </div>
+          <div className="tech-grid rnd-gap">
+            <Reveal>
+              <span className="eyebrow">R&amp;D / sm4rtSeal</span>
+              <h2>
+                {t.sealTitle} <span className="badge violet-badge">{t.rnd}</span>
+              </h2>
+              <p>{t.sealText}</p>
+            </Reveal>
+            <Reveal className="seal-diagram">
+              <div className="seal-ring">
+                <ShieldCheck size={68} />
+                <Radio size={25} />
+              </div>
+              <span className="badge violet-badge">{t.rnd}</span>
+            </Reveal>
+          </div>
         </div>
       </section>
       <section className="section">
         <div className="container">
           <SectionHeading title={t.visionTitle} text={t.visionText} />
           <div className="flow-diagram">
-            {t.diagram.map((d, i) => {
+            {t.diagram.map((item, i) => {
               const Icon = [Package, Radio, Cpu, BarChart3][i] ?? Cpu;
               return (
-                <div key={d}>
+                <div key={item}>
                   <Icon />
-                  <h3>{d}</h3>
+                  <h3>{item}</h3>
                   {i < 3 && <ChevronRight className="flow-arrow" />}
                 </div>
               );
@@ -356,6 +835,7 @@ export function TechnologyPage() {
     </main>
   );
 }
+
 export function EcosystemPage() {
   const { t } = useLanguage();
   return (
@@ -368,7 +848,7 @@ export function EcosystemPage() {
         <div className="container">
           <div className="region-grid">
             {t.regions.map((r, i) => (
-              <Reveal key={r[0]} className="info-card">
+              <Reveal key={r[0]} className="info-card spotlight" delay={i * 0.1}>
                 <Globe2 />
                 <span className="eyebrow">0{i + 1}</span>
                 <h3>{r[0]}</h3>
@@ -382,21 +862,26 @@ export function EcosystemPage() {
       <section className="section alternate-band">
         <div className="container">
           <SectionHeading title={t.modelTitle} />
-          <div className="two-columns">
-            {t.models.map((m) => (
-              <div className="model-block" key={m[0]}>
-                <Users />
-                <h3>{m[0]}</h3>
-                <p>{m[1]}</p>
-              </div>
-            ))}
+          <div className="partner-groups">
+            {t.models.map((m, i) => {
+              const Icon = partnerGroupIcons[i] ?? Users;
+              return (
+                <Reveal className="model-block spotlight" key={m[0]} delay={(i % 2) * 0.1}>
+                  <Icon />
+                  <h3>{m[0]}</h3>
+                  <p>{m[1]}</p>
+                </Reveal>
+              );
+            })}
           </div>
+          <p className="fine-print">{t.partnershipNote}</p>
         </div>
       </section>
       <CallToAction />
     </main>
   );
 }
+
 export function AboutPage() {
   const { t } = useLanguage();
   return (
@@ -407,55 +892,96 @@ export function AboutPage() {
         intro={t.aboutIntro}
         text={t.aboutText}
       />
+      <section className="container facts-section">
+        <Reveal className="facts spotlight">
+          <span className="eyebrow">
+            <i />
+            {t.factsLabel}
+          </span>
+          <dl>
+            {t.facts.map((f) => (
+              <div key={f[0]}>
+                <dt>{f[0]}</dt>
+                <dd>{f[1]}</dd>
+              </div>
+            ))}
+          </dl>
+        </Reveal>
+      </section>
       <section className="section alternate-band">
         <div className="container two-columns">
           <Reveal className="mission-block">
             <span className="eyebrow">01 / ARV TECH</span>
-            <h2>{t.mission}</h2>
-            <p>{t.missionText}</p>
-          </Reveal>
-          <Reveal className="mission-block">
-            <span className="eyebrow">02 / ARV TECH</span>
             <h2>{t.vision}</h2>
             <p>{t.visionAbout}</p>
+          </Reveal>
+          <Reveal className="mission-block" delay={0.1}>
+            <span className="eyebrow">02 / ARV TECH</span>
+            <h2>{t.mission}</h2>
+            <ul className="mission-list">
+              {t.missionPoints.map((m) => (
+                <li key={m}>
+                  <ChevronRight size={16} />
+                  {m}
+                </li>
+              ))}
+            </ul>
           </Reveal>
         </div>
       </section>
       <section className="section">
         <div className="container">
-          <SectionHeading title={t.valuesTitle} />
-          <div className="steps-grid">
-            {t.values.map((v, i) => {
-              const Icon = [Network, Layers3, Users][i] ?? Users;
+          <Reveal>
+            <SectionHeading label={t.valuesLabel} title={t.valuesTitle} />
+          </Reveal>
+          <div className="values-chain">
+            <div className="values-line" aria-hidden>
+              <i />
+            </div>
+            {t.values.map((v, i) => (
+              <Reveal key={v} className="value-node" delay={i * 0.1}>
+                <span>0{i + 1}</span>
+                <strong>{v}</strong>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+      <section className="section alternate-band">
+        <div className="container">
+          <SectionHeading title={t.commitmentTitle} />
+          <div className="commit-grid">
+            {t.commitments.map((c, i) => {
+              const Icon = commitmentIcons[i] ?? ShieldCheck;
               return (
-                <Reveal className="step" key={v[0]}>
+                <Reveal key={c[0]} className="info-card spotlight" delay={i * 0.08}>
                   <Icon />
-                  <h3>{v[0]}</h3>
-                  <p>{v[1]}</p>
+                  <span className="eyebrow">0{i + 1}</span>
+                  <h3>{c[0]}</h3>
+                  <p>{c[1]}</p>
                 </Reveal>
               );
             })}
           </div>
         </div>
       </section>
-      <section className="section alternate-band">
+      <section className="section">
         <div className="container">
           <SectionHeading title={t.leadership} text={t.leadershipText} />
           <div className="leader-grid">
-            {[0, 1, 2].map((i) => (
-              <div key={i} className="leader-card">
+            {team.map((m, i) => (
+              <Reveal key={m.name} className="leader-card" delay={i * 0.1}>
                 <div className="leader-photo">
-                  <UserRound size={54} />
-                  <span>{t.photo}</span>
+                  <img src={m.photo} alt={m.name} loading="lazy" width={448} height={576} />
                 </div>
-                <h3>{t.leaderName}</h3>
-                <p>{t.leaderRole}</p>
-              </div>
+                <h3>{m.name}</h3>
+                <p>{t.leaderRoles[i]}</p>
+              </Reveal>
             ))}
           </div>
         </div>
       </section>
-      <section className="section">
+      <section className="section alternate-band">
         <div className="container relationship">
           <Workflow />
           <div>
@@ -477,6 +1003,7 @@ export function AboutPage() {
     </main>
   );
 }
+
 export function PartnerPage() {
   const { t } = useLanguage();
   const [ready, setReady] = useState(false);
@@ -501,9 +1028,9 @@ export function PartnerPage() {
         <div className="container partner-layout">
           <div className="partner-types">
             {t.partnerTypes.map((p, i) => {
-              const Icon = [Cpu, Globe2, Package, BarChart3][i] ?? Users;
+              const Icon = partnerGroupIcons[i] ?? Users;
               return (
-                <Reveal key={p[0]} className="partner-type">
+                <Reveal key={p[0]} className="partner-type" delay={i * 0.08}>
                   <Icon />
                   <div>
                     <h3>{p[0]}</h3>
@@ -526,7 +1053,7 @@ export function PartnerPage() {
               </Button>
             </div>
           </div>
-          <form className="inquiry-form" onSubmit={submit}>
+          <form className="inquiry-form spotlight" onSubmit={submit}>
             <h2>{t.formTitle}</h2>
             <p>{t.formText}</p>
             <div className="form-grid">

@@ -4,8 +4,8 @@ import { pageHead } from "@/lib/page-head";
 export const Route = createFileRoute("/")({
   head: () =>
     pageHead(
-      "Global Access, Delivered as a Service",
-      "Malaysian logistics technology connecting Malaysia, China and ASEAN through ARV Freight OS and Global Access-as-a-Service.",
+      "Integrated Logistics & Technology Ecosystem",
+      "ARV Tech Sdn. Bhd. is a Malaysian integrated logistics and technology ecosystem company connecting trade, logistics operations and AI-powered digital innovation.",
     ),
   component: HomePage,
 });

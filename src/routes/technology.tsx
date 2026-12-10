@@ -4,8 +4,8 @@ import { pageHead } from "@/lib/page-head";
 export const Route = createFileRoute("/technology")({
   head: () =>
     pageHead(
-      "Connected Logistics Technology",
-      "Explore IoT GPS and temperature tracking, sm4rtSeal research and the ARV Tech vision for connected logistics.",
+      "Technology & Digital Innovation",
+      "ARV Tech’s dual-track technology strategy: ARV Freight, TidyLead and HRMS, plus IoT and sm4rtSeal research.",
     ),
   component: TechnologyPage,
 });

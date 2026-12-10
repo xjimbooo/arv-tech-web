@@ -1,95 +1,297 @@
 {
-  "nav": ["Home", "Platform", "Technology", "Ecosystem", "About"],
+  "nav": ["Home", "Solutions", "ARV Freight", "Technology", "Ecosystem", "About"],
   "partner": "Partner With Us",
-  "tagline": "GLOBAL ACCESS-AS-A-SERVICE",
-  "heroTitle": ["Global Access,", "Delivered as", "a Service."],
-  "heroText": "Connecting Malaysia, China and ASEAN logistics through one intelligent platform. Built for a world that moves together.",
-  "explore": "Explore the Platform",
-  "based": "DEVELOPED IN MALAYSIA. CONNECTED TO THE WORLD.",
+  "tagline": "INTEGRATED LOGISTICS & TECHNOLOGY ECOSYSTEM",
+  "heroTitle": ["Connecting Trade.", "Empowering Logistics.", "Driving Innovation."],
+  "heroText": "ARV Tech connects logistics operations, digital innovation and international trade solutions — through technology platforms, logistics service arrangements and strategic partnerships.",
+  "explore": "Explore Our Solutions",
+  "based": "BASED IN KUALA LUMPUR. CONNECTED TO THE WORLD.",
   "scroll": "DISCOVER THE ECOSYSTEM",
   "active": "Active corridor",
-  "soon": "Coming Soon",
-  "mapLabel": "MALAYSIA–CHINA–ASEAN CORRIDOR",
-  "hub": "MALAYSIA HUB",
-  "mapCaption": "ONE PLATFORM. A CONNECTED REGION.",
-  "gaasLabel": "THE GAAS MODEL",
-  "gaasTitle": "Access is the new advantage.",
-  "gaasText": "Global Access-as-a-Service gives logistics players the technology, network and visibility to move beyond borders.",
+  "soon": "In development",
+  "mapLabel": "MALAYSIA–CHINA–ASEAN–CENTRAL ASIA",
+  "hub": "BUSINESS BASE",
+  "mapCaption": "ONE ECOSYSTEM. A CONNECTED REGION.",
+  "hud": ["HQ · KUALA LUMPUR", "CORRIDOR 1 · MY ⇄ CN", "PLATFORM · ARV FREIGHT"],
+  "gaasLabel": "TRANSFORMING LOGISTICS & TRADE",
+  "gaasTitle": "From scattered nodes to one integrated network.",
+  "gaasText": "We bridge the gap between traditional operations and intelligent digital infrastructure, through integrated logistics services and AI-powered technology.",
   "steps": [
-    ["Connect", "Join a connected ecosystem of regional logistics players."],
-    ["Access", "Unlock trade corridors through one digital platform."],
-    ["Grow", "Expand your reach with shared infrastructure and intelligence."]
-  ],
-  "pillarsLabel": "OUR TECHNOLOGY FOUNDATION",
-  "pillarsTitle": "Three pillars. One connected future.",
-  "pillarsText": "Purpose-built technology meets regional expertise to power the next generation of cross-border trade.",
-  "pillars": [
     [
-      "ARV Freight OS",
-      "The digital operating system for modern logistics. One workspace for bookings, shipments and your partner network.",
-      "Explore the platform"
+      "The challenge",
+      "Cross-border trade is growing more complex: fragmented systems, manual documentation, limited visibility and disconnected communication."
     ],
     [
-      "IoT & Smart Tracking",
-      "Connected devices bring GPS and temperature visibility to your cargo, from origin to destination.",
+      "Our approach",
+      "Integrated logistics services combined with AI-powered technology, coordinated by one accountable team."
+    ],
+    [
+      "The outcome",
+      "Unified, integrated operations that meet the growing demand for digitalisation and automation."
+    ]
+  ],
+  "pillarsLabel": "OUR INTEGRATED BUSINESS ECOSYSTEM",
+  "pillarsTitle": "Three layers. One connected ecosystem.",
+  "pillarsText": "Technology, freight and supply-chain capabilities working together, from first quotation to final delivery.",
+  "pillars": [
+    [
+      "Technology & Digital Innovation",
+      "AI-powered freight management, digital business applications, intelligent workflow automation and internal digital infrastructure.",
       "Discover our technology"
     ],
     [
-      "Corridor Ecosystem",
-      "Local expertise. Regional access. A connected network across Malaysia, China and ASEAN.",
-      "Explore the ecosystem"
+      "Freight & Logistics Solutions",
+      "Sea and air freight, import and export coordination, customs clearance through appointed licensed partners, trucking, project cargo and door-to-door logistics.",
+      "View freight solutions"
+    ],
+    [
+      "Integrated Supply Chain & Trade",
+      "Warehousing, distribution, cargo fulfilment, inventory coordination, cross-border logistics and international supply-chain coordination.",
+      "View supply-chain solutions"
     ]
   ],
-  "stats": ["Trade corridors", "Ecosystem partners", "Shipments tracked", "Countries connected"],
-  "statsNote": "METRICS TO BE UPDATED",
+  "stats": [
+    ["3", "Integrated business layers"],
+    ["3", "Strategic trade corridors"],
+    ["4", "Market focus regions"],
+    ["3", "Proprietary digital platforms"]
+  ],
   "engagement": "Industry Engagements & Collaborations",
-  "engagementText": "An ecosystem built through meaningful conversations and shared ambition.",
+  "engagementText": "An ecosystem built through business relationships, operational collaboration and strategic discussions.",
   "logo": "LOGO PLACEHOLDER",
-  "ctaTitle": "Building the digital backbone\nof cross-border trade.",
-  "ctaText": "Let’s build it together.",
-  "footerText": "Technology that connects logistics.\nAccess that opens possibilities.",
+  "ctaTitle": "Building the future\nof global logistics.",
+  "ctaText": "Connect businesses. Simplify trade. Let’s build it together.",
+  "footerText": "Connecting Trade. Empowering Logistics.\nDriving Innovation.",
   "quick": "Explore",
   "contact": "Get in touch",
-  "registration": "SSM Registration: [XXXXXXXX-X]",
-  "address": "[Full company address]\nSelangor, Malaysia",
+  "registration": "SSM Registration: 202601041009 (1703104-D)",
+  "address": "Level 25, Menara Worldwide\n198, Jalan Bukit Bintang\n55100 Kuala Lumpur, Malaysia",
   "rights": "All rights reserved.",
   "sisterLink": "Visit ARV Freight",
   "linkedIn": "LinkedIn · link to be added",
-  "platformLabel": "OUR PLATFORM",
-  "platformTitle": "ARV Freight OS",
-  "platformIntro": "One operating system. A clearer view of your logistics.",
-  "platformText": "Developed by ARV Tech and hosted in Malaysia, ARV Freight OS brings essential logistics workflows into one connected digital workspace.",
-  "modulesLabel": "A CONNECTED WORKSPACE",
-  "modulesTitle": "Built around the way logistics moves.",
-  "modules": [
-    ["Booking & quotation", "Bring quote requests and booking workflows into one place."],
-    ["Shipment tracking", "Follow shipment progress with a shared operational view."],
-    ["Documentation", "Keep shipment documents connected to the work they support."],
-    ["Partner network", "Coordinate with the people and businesses across your network."],
-    ["Analytics dashboard", "Turn operational information into clearer business decisions."]
+  "solutionsLabel": "OUR SOLUTIONS",
+  "solutionsTitle": "Integrated freight,\nlogistics & supply chain.",
+  "solutionsIntro": "Technology-driven. Partner-enabled. Globally connected.",
+  "solutionsText": "From origin to final destination, ARV Tech coordinates the movement of cargo and the information around it — combining logistics services with our own digital platforms.",
+  "servicesLabel": "FREIGHT & LOGISTICS",
+  "servicesTitle": "Integrated freight & logistics solutions.",
+  "services": [
+    ["Sea Freight", "FCL & LCL"],
+    ["Air Freight", "Time-critical cargo"],
+    ["Import & Export Coordination", "Trade documentation & flow"],
+    ["Customs Clearance", "Through appointed licensed partners"],
+    ["Trucking & Haulage", "Domestic & cross-border"],
+    ["Warehousing", "Storage coordination"],
+    ["Distribution", "Distribution management"],
+    ["Project Cargo", "Out-of-gauge & heavy lift"],
+    ["Door-to-Door Logistics", "Single point of coordination"],
+    ["Cross-Border Logistics", "Regional connectivity"]
   ],
-  "editable": "Module placeholder · subject to refinement",
-  "how": "From connection to coordination.",
+  "modelLabel": "OPERATING MODEL",
+  "modelHeading": "Technology-Driven. Partner-Enabled. Globally Connected.",
+  "modelText": "ARV Tech manages customer relationships, commercial arrangements, quotations, shipment coordination and overall service delivery management.",
+  "modelNote": "Licensed forwarding partners undertake regulated forwarding activities and customs clearance where applicable.",
+  "chainLabel": "CONNECTING THE SUPPLY CHAIN",
+  "chainTitle": "From initial cargo movement to final delivery.",
+  "chainText": "ARV Tech supports businesses through coordinated logistics services and partner-enabled supply-chain solutions.",
+  "chainLayer": "ARV Tech Coordination & Management Layer",
+  "chainStages": [
+    "Origin",
+    "Freight",
+    "Port / Airport",
+    "Warehousing",
+    "Distribution",
+    "Final Destination"
+  ],
+  "chainCapabilities": [
+    "Warehousing and storage coordination",
+    "Distribution management",
+    "Cargo fulfilment coordination",
+    "Inventory coordination",
+    "Domestic transportation arrangements",
+    "International supply-chain coordination",
+    "Logistics partner network management"
+  ],
+  "platformLabel": "AI-NATIVE FREIGHT OPERATIONS",
+  "platformTitle": "ARV Freight",
+  "platformIntro": "Powering the future of freight with artificial intelligence.",
+  "platformText": "ARV Freight is the AI operating system for modern forwarders — manage shipments, automate documentation, streamline operations and delight customers, all in one cloud platform.",
+  "platformLinks": ["Visit arvfreight.com", "Talk to ARV Tech"],
+  "platformPerks": ["First payment covers 60 days", "Onboard in under a week", "Cancel anytime"],
+  "switchLabel": "WHY TEAMS SWITCH",
+  "switchTitle": "Retire the chaos of freight ops.",
+  "switchText": "The old stack of email, PDFs and spreadsheets is expensive, slow and error-prone. ARV Freight replaces it with an AI-first operating model your team will actually use.",
+  "beforeLabel": "BEFORE · MANUAL & FRAGMENTED",
+  "afterLabel": "AFTER · ARV FREIGHT",
+  "before": [
+    ["Manual paperwork", "BLs, invoices and permits typed by hand."],
+    ["Email overload", "Status buried in 200-message threads."],
+    ["Poor visibility", "No single source of truth for shipments."],
+    ["Delayed updates", "Customers chase for milestones."],
+    ["Spreadsheet chaos", "Ops runs on a dozen fragile sheets."],
+    ["Disconnected systems", "Finance, ops and CRM never speak."],
+    ["Compliance risk", "HS-code and customs errors cost days."]
+  ],
+  "after": [
+    "Auto-generated shipping docs in one click",
+    "AI email assistant drafts every reply",
+    "Live shipment tracker across ocean, air and road",
+    "Real-time milestone updates for your team",
+    "One unified operational database",
+    "Native CRM, finance, warehouse and analytics",
+    "AI HS-code and document validation"
+  ],
+  "suiteLabel": "PRODUCT SUITE",
+  "suiteTitle": "Every step of freight, unified in one AI-first platform.",
+  "suiteText": "From the first quote to the final invoice — quotation, booking, documentation, tracking, finance, warehouse, CRM and analytics all live inside ARV Freight.",
+  "suite": [
+    [
+      "Documents",
+      "BL, AWB, invoices, packing lists, COO, permits and customs forms — generated and validated automatically."
+    ],
+    [
+      "Quotation",
+      "Create, share, version and convert quotes to bookings, with customer approval built in."
+    ],
+    ["Booking", "Ocean, air, LCL, FCL and trucking bookings in one workflow."],
+    [
+      "Shipment tracking",
+      "Milestones, ETA prediction and exception alerts across ocean, air and road."
+    ],
+    ["Finance", "Billing, costing, invoicing, GP, receivables and payables in one ledger."],
+    ["Warehouse", "Inventory, container movement and cargo status across your network."],
+    ["CRM", "Customers, leads and a sales pipeline your ops team will actually maintain."],
+    ["AI Analytics", "Revenue, shipment, GP and customer insights with plain-language drill-down."]
+  ],
+  "lunaLabel": "LUNA AI",
+  "lunaTitle": "Meet Luna, a senior forwarder available 24/7.",
+  "lunaText": "Instant guidance on compliance, HS codes, customs regimes, incoterms and paperwork — grounded in your own shipment history.",
+  "lunaPoints": [
+    "Chat interface trained on freight operations",
+    "Cites customs and HS references",
+    "Escalates to your team when unsure"
+  ],
+  "lunaStatus": "Online · trained on your ops",
+  "lunaChat": [
+    "What HS code should I use for lithium-ion power banks to Germany?",
+    "Most 10,000mAh power banks fall under HS 8507.60. Air freight also needs UN 3480 dangerous-goods docs. Want me to draft them?"
+  ],
+  "lunaNote": "Illustrative conversation.",
+  "modulesLabel": "AI-NATIVE AGENTS",
+  "modulesTitle": "Meet your AI logistics team.",
+  "modulesText": "Six specialised AI agents work alongside your team — always on, always learning, always in context of your shipments, customers and finance.",
+  "agentStatus": "Active",
+  "modules": [
+    ["AI Operations Manager", "Orchestrates bookings, documents and milestones across operations."],
+    ["AI Documentation Officer", "Drafts and validates BLs, AWBs, invoices and permits."],
+    ["AI Customs Assistant", "HS-code guidance, DG paperwork and customs regime advice."],
+    ["AI Finance Assistant", "Costing, invoice generation, receivables and GP analysis."],
+    [
+      "AI Customer Support",
+      "Answers questions on shipments, documents and customs, and escalates on demand."
+    ],
+    ["AI Analytics Assistant", "Ask questions in plain English — get charts and insights back."]
+  ],
+  "capabilitiesLabel": "NINE AI CAPABILITIES, ONE PLATFORM",
+  "capabilities": [
+    "AI Shipment Assistant",
+    "Freight Chat",
+    "HS Code Recommendation",
+    "Document Validation",
+    "Expense Detection",
+    "ETA Prediction",
+    "Email Assistant",
+    "Workflow Automation",
+    "Cargo Risk Detection"
+  ],
+  "workflowLabel": "END-TO-END WORKFLOW",
+  "workflowTitle": "From quote to reporting — automated on one route.",
+  "workflowText": "ARV Freight guides every shipment through eight streamlined stages, with AI checkpoints between each hand-off.",
+  "workflowStages": [
+    "Quote",
+    "Booking",
+    "Documentation",
+    "Customs",
+    "Shipment",
+    "Delivery",
+    "Invoice",
+    "Reporting"
+  ],
+  "audienceLabel": "BUILT FOR EVERY SIZE",
+  "audienceTitle": "One platform for every player in the supply chain.",
+  "audienceText": "From lean SME teams handling a few shipments a week to enterprises coordinating thousands of containers, ARV Freight adapts to your operating model.",
+  "audiences": [
+    "Freight forwarders",
+    "Logistics providers",
+    "Shipping companies",
+    "Importers & exporters",
+    "Customs brokers",
+    "SME & enterprise"
+  ],
+  "securityLabel": "ENTERPRISE SECURITY",
+  "securityTitle": "Built for compliance, ready for enterprise.",
+  "security": [
+    ["Role-based access", "Granular permissions per team, module and record."],
+    ["End-to-end encryption", "AES-256 at rest, TLS 1.3 in transit."],
+    ["Audit trails", "Every action logged and exportable."],
+    ["Backups & recovery", "Point-in-time restore across multi-region infrastructure."],
+    ["SSO ready · API-first", "SAML/OIDC ready, with a REST and webhook API."]
+  ],
+  "how": "From six AI agents to one autonomous system.",
   "platformSteps": [
-    ["Connect your network", "Bring your operations and ecosystem together."],
-    ["Manage your workflows", "Coordinate bookings, documents and shipments."],
-    ["See the bigger picture", "Access shared visibility across your trade corridors."]
+    ["Specialised AI agents", "Six specialised AI agents support distinct freight workflows."],
+    [
+      "Connected intelligence",
+      "Agents share context across quotation, shipments, documents and reporting."
+    ],
+    ["Autonomous Freight OS", "Our technology vision: one Autonomous Freight Operating System."]
   ],
   "dashboardTitle": "Operations overview",
   "dashboardBadge": "ILLUSTRATIVE PREVIEW",
-  "dashboardNav": ["Overview", "Shipments", "Documents", "Network"],
+  "dashboardNav": ["Overview", "Shipments", "Documents", "AI Agents"],
   "dashboardStats": ["Active shipments", "In transit", "Documents ready"],
   "dashboardTable": ["Reference", "Trade corridor", "Status"],
   "dashboardRows": [
     ["DEMO-001", "Malaysia → China", "In transit"],
-    ["DEMO-002", "China → ASEAN", "Booked"],
-    ["DEMO-003", "Malaysia → ASEAN", "Documentation"]
+    ["DEMO-002", "Malaysia → ASEAN", "Booked"],
+    ["DEMO-003", "Malaysia → Central Asia", "Documentation"]
   ],
   "dashboardNote": "Concept dashboard — sample data, not live platform metrics.",
-  "techLabel": "CONNECTED INTELLIGENCE",
-  "techTitle": "Visibility beyond the border.",
-  "techIntro": "Connecting physical cargo with digital intelligence.",
-  "techText": "From location to condition, our technology pipeline is designed to make logistics more visible, connected and accountable.",
+  "techLabel": "TECHNOLOGY & DIGITAL INNOVATION",
+  "techTitle": "Building our\ndigital infrastructure.",
+  "techIntro": "A dual-track technology development strategy.",
+  "techText": "ARV Tech combines commercial technology innovation with proprietary internal digital infrastructure — developed responsibly, with emphasis on reliability, accountability and operational value.",
+  "tracksLabel": "DUAL-TRACK STRATEGY",
+  "tracksTitle": "Commercial innovation. Internal infrastructure.",
+  "techFocus": [
+    "AI-driven optimisation",
+    "Intelligent workflow automation",
+    "Blockchain transparency",
+    "Digital twin platforms"
+  ],
+  "tracks": [
+    [
+      "Commercial Technology Platform",
+      "ARV Freight",
+      "AI-powered Freight Management System designed for the freight and logistics industry.",
+      "External B2B SaaS"
+    ],
+    [
+      "Internal Digital Application",
+      "TidyLead",
+      "Proprietary AI-powered CRM supporting lead management, customer relationships, business development and internal sales workflows.",
+      "Internal team use"
+    ],
+    [
+      "Internal Digital Application",
+      "HRMS",
+      "Proprietary Human Resource Management System supporting employee information, HR administration and workforce coordination.",
+      "Internal team use"
+    ]
+  ],
+  "rndLabel": "RESEARCH & DEVELOPMENT",
+  "rndTitle": "Connecting physical cargo with digital intelligence.",
+  "rndText": "Alongside our AI platforms, we are researching connected devices that bring location, condition and integrity data into logistics workflows.",
   "iotTitle": "IoT GPS + temperature tracking",
   "iotText": "Location and temperature signals give logistics teams a clearer view of cargo in motion. For cold-chain operations, condition visibility supports more informed decisions.",
   "iotTags": ["GPS location", "Temperature visibility", "Cold-chain use case"],
@@ -97,87 +299,132 @@
   "rnd": "In R&D",
   "sealText": "Our smart-seal research explores a connected layer of cargo integrity and visibility. Currently in research and development; not a commercially available product.",
   "visionTitle": "The connected logistics vision",
-  "visionText": "Devices, platforms and corridor partners working as one ecosystem — turning disconnected events into a more complete operational picture.",
-  "diagram": ["Cargo & devices", "Secure connectivity", "ARV Freight OS", "Operational visibility"],
-  "ecoLabel": "THE CORRIDOR ECOSYSTEM",
-  "ecoTitle": "Local roots. Regional reach.",
-  "ecoIntro": "A connected vision for Malaysia–China–ASEAN trade.",
-  "ecoText": "Explore the regions at the heart of our corridor ecosystem, with Malaysia as the technology and coordination hub.",
+  "visionText": "Devices, AI platforms and logistics partners working as one ecosystem — turning disconnected events into a more complete operational picture.",
+  "diagram": ["Cargo & devices", "Secure connectivity", "ARV Freight", "Operational visibility"],
+  "ecoLabel": "OUR MARKET FOCUS",
+  "ecoTitle": "Local roots.\nRegional reach.",
+  "ecoIntro": "Connecting regional and international trade.",
+  "ecoText": "We strengthen international connectivity through local operating relationships, partner-enabled logistics execution and technology-driven coordination.",
   "regions": [
     [
       "Malaysia",
-      "Technology & coordination hub",
-      "Home to ARV Tech and the Malaysia-hosted ARV Freight OS."
+      "Primary market & business base",
+      "Home to ARV Tech in Kuala Lumpur — where customer relationships, partner coordination and technology delivery come together."
     ],
     [
       "China",
-      "Yunnan · Shandong",
-      "Regional focus connecting China’s trade networks with Malaysia and ASEAN."
+      "Corridor 1 · Priority strategic corridor",
+      "Malaysia ↔ China: cross-border freight, trade facilitation, local operational collaboration and logistics connectivity."
     ],
     [
       "ASEAN",
-      "Connected regional access",
-      "An ecosystem vision bringing Southeast Asian logistics players closer together."
+      "Corridor 3 · Regional expansion",
+      "Malaysia ↔ ASEAN: logistics coordination, trade connectivity and supply-chain opportunities."
     ],
     [
       "Central Asia",
-      "Kazakhstan · Coming Soon",
-      "A future corridor focus. Expansion remains planned, not an active service."
+      "Corridor 2 · Development corridor",
+      "Malaysia ↔ Kazakhstan / Central Asia: international logistics connectivity, strategic partner arrangements and regional trade opportunities."
     ]
   ],
-  "modelTitle": "Stronger connections. Shared opportunity.",
+  "modelTitle": "Building a connected partnership ecosystem.",
   "models": [
     [
-      "Local Operating Partners",
-      "Regional market knowledge and on-the-ground coordination, connected through shared technology."
+      "Logistics & Operational Partners",
+      "Licensed forwarding companies, shipping lines, transport and haulage operators, and warehousing operators."
     ],
     [
-      "Service Partners",
-      "Logistics and warehouse expertise contributing to a more connected corridor ecosystem."
+      "Technology & Digital Partners",
+      "AI and software technology providers, digital infrastructure providers and technology integration partners."
+    ],
+    [
+      "International Strategic Partners",
+      "Regional business partners, cross-border logistics operators and international trade collaborators."
+    ],
+    [
+      "Government & Institutional Ecosystem",
+      "Investment and trade development agencies, digital economy institutions, GLCs and port authorities."
     ]
   ],
+  "partnershipNote": "Partnerships are developed through existing business relationships, operational collaboration, formal agreements where applicable, and ongoing strategic discussions.",
   "selectRegion": "Select a region to explore",
   "aboutLabel": "ABOUT ARV TECH",
-  "aboutTitle": "Technology with a\ncross-border purpose.",
-  "aboutIntro": "A Malaysian technology company building for a connected region.",
-  "aboutText": "ARV Tech Sdn Bhd is the technology developer behind ARV Freight. Based in Selangor, Malaysia, we are building digital infrastructure that gives logistics players access to regional trade corridors.",
-  "mission": "Our mission",
-  "missionText": "Make cross-border access simpler through connected technology, shared visibility and regional collaboration.",
-  "vision": "Our vision",
-  "visionAbout": "A logistics ecosystem where borders do not limit opportunity.",
-  "valuesTitle": "The principles behind the platform.",
-  "values": [
-    ["Connection", "Bring technology, people and markets closer together."],
-    ["Clarity", "Make complexity easier to understand and act on."],
-    ["Collaboration", "Build lasting value through shared ambition."]
+  "aboutTitle": "An integrated logistics &\ntechnology ecosystem.",
+  "aboutIntro": "Connecting Trade. Empowering Logistics. Driving Innovation.",
+  "aboutText": "ARV Tech Sdn. Bhd. is a Malaysian integrated logistics and technology ecosystem company focused on connecting logistics operations, digital innovation and international trade solutions. Through technology platforms, logistics service arrangements and strategic business relationships, ARV Tech aims to improve operational efficiency, strengthen supply-chain coordination and facilitate cross-border trade.",
+  "factsLabel": "COMPANY PROFILE",
+  "facts": [
+    ["Company", "ARV Tech Sdn. Bhd."],
+    ["Registration No.", "202601041009 (1703104-D)"],
+    ["Incorporated", "7 October 2026"],
+    ["Country", "Malaysia"],
+    ["Headquarters", "Menara Worldwide, Kuala Lumpur"]
   ],
-  "leadership": "Our leadership",
-  "leadershipText": "Leadership profiles will be added here.",
-  "leaderName": "[Leadership name]",
-  "leaderRole": "[Position / title]",
-  "photo": "PHOTO PLACEHOLDER",
-  "relationshipTitle": "Technology and operations. Distinct, connected roles.",
-  "relationshipText": "ARV Tech Sdn Bhd develops the technology behind ARV Freight. Its sister company, Arventure Global (M) Sdn Bhd, handles freight and logistics operations. The two are legally separate companies.",
+  "mission": "Our mission",
+  "missionPoints": [
+    "Develop innovative AI-powered and digital technologies.",
+    "Integrate logistics operations through intelligent platforms.",
+    "Facilitate efficient cross-border trade and supply-chain coordination.",
+    "Build strategic partnerships across local and international markets."
+  ],
+  "vision": "Our vision",
+  "visionAbout": "To become a leading technology-driven logistics ecosystem provider, enabling intelligent, integrated and seamless global trade.",
+  "valuesLabel": "OUR VALUES",
+  "valuesTitle": "Five values. One way of working.",
+  "values": ["Innovation", "Integrity", "Integration", "Excellence", "Collaboration"],
+  "commitmentTitle": "Our corporate commitment.",
+  "commitments": [
+    [
+      "Corporate Governance & Accountability",
+      "Promoting responsible management, transparency and accountability across business operations."
+    ],
+    [
+      "Regulatory Compliance",
+      "Operating in accordance with applicable laws, regulations and relevant industry requirements."
+    ],
+    [
+      "Data Protection & Cybersecurity",
+      "Prioritising the confidentiality, integrity and security of business and customer information."
+    ],
+    [
+      "Responsible AI & Technology",
+      "Developing and deploying digital technologies and AI solutions responsibly, with emphasis on reliability, accountability and operational value."
+    ],
+    [
+      "Sustainable Business Development",
+      "Building long-term business relationships, strengthening operational capabilities and supporting sustainable growth."
+    ]
+  ],
+  "leadership": "Meet our leadership",
+  "leadershipText": "The team building ARV Tech’s integrated logistics and technology ecosystem.",
+  "leaderRoles": [
+    "Founder & CEO",
+    "Co-Founder & CTO",
+    "Vice Operations Manager",
+    "Head of Finance"
+  ],
+  "relationshipTitle": "Building an integrated logistics and technology ecosystem.",
+  "relationshipText": "We connect businesses, simplify trade and help empower the future of global logistics — with ARV Freight as our flagship AI platform.",
   "partnerLabel": "BUILD WITH US",
   "partnerTitle": "A shared vision.\nA stronger ecosystem.",
   "partnerIntro": "Let’s open the next corridor of opportunity.",
-  "partnerText": "We welcome conversations with technology companies, local operators, service providers and investors who share our ambition for connected cross-border trade.",
+  "partnerText": "We welcome conversations with logistics operators, technology companies, international trade partners and institutions who share our ambition for connected cross-border trade.",
   "partnerTypes": [
     [
-      "Technology Partner",
-      "Explore integrations, connected solutions and complementary technology."
+      "Logistics & Operational Partner",
+      "Licensed forwarders, shipping lines, transport, haulage and warehousing operators."
     ],
     [
-      "Local Operating Partner",
-      "Bring regional expertise into a digitally connected corridor ecosystem."
+      "Technology & Digital Partner",
+      "AI and software providers, digital infrastructure and technology integration partners."
     ],
     [
-      "Logistics & Warehouse Service Partner",
-      "Connect your service capabilities with new ecosystem opportunities."
+      "International Strategic Partner",
+      "Regional business partners, cross-border logistics operators and trade collaborators."
     ],
     [
-      "Strategic Investor",
-      "Explore the long-term vision for logistics technology and regional access."
+      "Government & Institutional",
+      "Trade development agencies, digital economy institutions, GLCs and port authorities."
     ]
   ],
   "formTitle": "Start a conversation",

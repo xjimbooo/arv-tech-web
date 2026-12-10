@@ -1,178 +1,444 @@
 {
-  "nav": ["Utama", "Platform", "Teknologi", "Ekosistem", "Tentang Kami"],
+  "nav": ["Utama", "Penyelesaian", "ARV Freight", "Teknologi", "Ekosistem", "Tentang Kami"],
   "partner": "Jadi Rakan Kami",
-  "tagline": "AKSES GLOBAL SEBAGAI PERKHIDMATAN",
-  "heroTitle": ["Akses Global,", "Disampaikan sebagai", "Perkhidmatan."],
-  "heroText": "Menghubungkan logistik Malaysia, China dan ASEAN melalui satu platform pintar. Dibina untuk dunia yang bergerak bersama.",
-  "explore": "Terokai Platform",
-  "based": "DIBANGUNKAN DI MALAYSIA. TERHUBUNG KE DUNIA.",
+  "tagline": "EKOSISTEM LOGISTIK & TEKNOLOGI BERSEPADU",
+  "heroTitle": ["Menghubungkan Perdagangan.", "Memperkasa Logistik.", "Memacu Inovasi."],
+  "heroText": "ARV Tech menghubungkan operasi logistik, inovasi digital dan penyelesaian perdagangan antarabangsa — melalui platform teknologi, aturan perkhidmatan logistik dan perkongsian strategik.",
+  "explore": "Terokai Penyelesaian Kami",
+  "based": "BERPANGKALAN DI KUALA LUMPUR. TERHUBUNG KE DUNIA.",
   "scroll": "TEROKAI EKOSISTEM",
   "active": "Koridor aktif",
-  "soon": "Akan Datang",
-  "mapLabel": "KORIDOR MALAYSIA–CHINA–ASEAN",
-  "hub": "HAB MALAYSIA",
-  "mapCaption": "SATU PLATFORM. RANTAU TERHUBUNG.",
-  "gaasLabel": "MODEL GAAS",
-  "gaasTitle": "Akses membuka kelebihan baharu.",
-  "gaasText": "Global Access-as-a-Service menyediakan teknologi, rangkaian dan keterlihatan untuk pemain logistik melangkaui sempadan.",
+  "soon": "Dalam pembangunan",
+  "mapLabel": "MALAYSIA–CHINA–ASEAN–ASIA TENGAH",
+  "hub": "PANGKALAN PERNIAGAAN",
+  "mapCaption": "SATU EKOSISTEM. RANTAU TERHUBUNG.",
+  "hud": ["IBU PEJABAT · KUALA LUMPUR", "KORIDOR 1 · MY ⇄ CN", "PLATFORM · ARV FREIGHT"],
+  "gaasLabel": "MENGUBAH LANDSKAP LOGISTIK & PERDAGANGAN",
+  "gaasTitle": "Daripada nod berselerak kepada satu rangkaian bersepadu.",
+  "gaasText": "Kami merapatkan jurang antara operasi tradisional dan infrastruktur digital pintar, melalui perkhidmatan logistik bersepadu dan teknologi berkuasa AI.",
   "steps": [
-    ["Hubungkan", "Sertai ekosistem pemain logistik serantau yang saling terhubung."],
-    ["Akses", "Buka peluang koridor perdagangan melalui satu platform digital."],
-    ["Berkembang", "Luaskan jangkauan dengan infrastruktur dan maklumat bersama."]
-  ],
-  "pillarsLabel": "ASAS TEKNOLOGI KAMI",
-  "pillarsTitle": "Tiga teras. Satu masa depan terhubung.",
-  "pillarsText": "Teknologi khusus dan kepakaran serantau untuk perdagangan rentas sempadan generasi seterusnya.",
-  "pillars": [
     [
-      "ARV Freight OS",
-      "Sistem operasi digital untuk logistik moden. Satu ruang kerja bagi tempahan, penghantaran dan rangkaian rakan anda.",
-      "Terokai platform"
+      "Cabaran",
+      "Perdagangan rentas sempadan semakin kompleks: sistem berpecah, dokumentasi manual, keterlihatan terhad dan komunikasi yang tidak terhubung."
     ],
     [
-      "IoT & Penjejakan Pintar",
-      "Peranti terhubung menyediakan keterlihatan GPS dan suhu kargo dari asal hingga destinasi.",
+      "Pendekatan kami",
+      "Perkhidmatan logistik bersepadu digabungkan dengan teknologi berkuasa AI, diselaraskan oleh satu pasukan yang bertanggungjawab."
+    ],
+    [
+      "Hasilnya",
+      "Operasi yang bersatu dan bersepadu bagi memenuhi permintaan pendigitalan dan automasi yang semakin meningkat."
+    ]
+  ],
+  "pillarsLabel": "EKOSISTEM PERNIAGAAN BERSEPADU KAMI",
+  "pillarsTitle": "Tiga lapisan. Satu ekosistem terhubung.",
+  "pillarsText": "Keupayaan teknologi, pengangkutan barang dan rantaian bekalan bergerak seiring, dari sebut harga pertama hingga penghantaran akhir.",
+  "pillars": [
+    [
+      "Teknologi & Inovasi Digital",
+      "Pengurusan pengangkutan barang berkuasa AI, aplikasi perniagaan digital, automasi aliran kerja pintar dan infrastruktur digital dalaman.",
       "Terokai teknologi kami"
     ],
     [
-      "Ekosistem Koridor",
-      "Kepakaran tempatan. Akses serantau. Rangkaian terhubung merentasi Malaysia, China dan ASEAN.",
-      "Terokai ekosistem"
+      "Penyelesaian Pengangkutan & Logistik",
+      "Pengangkutan laut dan udara, penyelarasan import dan eksport, pelepasan kastam melalui rakan berlesen yang dilantik, trak, kargo projek dan logistik pintu ke pintu.",
+      "Lihat penyelesaian pengangkutan"
+    ],
+    [
+      "Rantaian Bekalan & Perdagangan Bersepadu",
+      "Pergudangan, pengedaran, pemenuhan kargo, penyelarasan inventori, logistik rentas sempadan dan penyelarasan rantaian bekalan antarabangsa.",
+      "Lihat penyelesaian rantaian bekalan"
     ]
   ],
-  "stats": ["Koridor perdagangan", "Rakan ekosistem", "Penghantaran dijejak", "Negara terhubung"],
-  "statsNote": "METRIK AKAN DIKEMAS KINI",
-  "engagement": "Industry Engagements & Collaborations",
-  "engagementText": "Ekosistem yang dibina melalui perbincangan bermakna dan aspirasi bersama.",
+  "stats": [
+    ["3", "Lapisan perniagaan bersepadu"],
+    ["3", "Koridor perdagangan strategik"],
+    ["4", "Rantau fokus pasaran"],
+    ["3", "Platform digital proprietari"]
+  ],
+  "engagement": "Penglibatan & Kerjasama Industri",
+  "engagementText": "Ekosistem yang dibina melalui hubungan perniagaan, kerjasama operasi dan perbincangan strategik.",
   "logo": "RUANG LOGO",
-  "ctaTitle": "Membina tulang belakang digital\nperdagangan rentas sempadan.",
-  "ctaText": "Mari membinanya bersama.",
-  "footerText": "Teknologi yang menghubungkan logistik.\nAkses yang membuka peluang.",
+  "ctaTitle": "Membina masa depan\nlogistik global.",
+  "ctaText": "Hubungkan perniagaan. Permudahkan perdagangan. Mari membinanya bersama.",
+  "footerText": "Menghubungkan Perdagangan. Memperkasa Logistik.\nMemacu Inovasi.",
   "quick": "Terokai",
   "contact": "Hubungi kami",
-  "registration": "Pendaftaran SSM: [XXXXXXXX-X]",
-  "address": "[Alamat penuh syarikat]\nSelangor, Malaysia",
+  "registration": "Pendaftaran SSM: 202601041009 (1703104-D)",
+  "address": "Level 25, Menara Worldwide\n198, Jalan Bukit Bintang\n55100 Kuala Lumpur, Malaysia",
   "rights": "Hak cipta terpelihara.",
   "sisterLink": "Lawati ARV Freight",
   "linkedIn": "LinkedIn · pautan akan ditambah",
-  "platformLabel": "PLATFORM KAMI",
-  "platformTitle": "ARV Freight OS",
-  "platformIntro": "Satu sistem operasi. Pandangan logistik yang lebih jelas.",
-  "platformText": "Dibangunkan oleh ARV Tech dan dihoskan di Malaysia, ARV Freight OS menyatukan aliran kerja logistik dalam satu ruang digital terhubung.",
-  "modulesLabel": "RUANG KERJA TERHUBUNG",
-  "modulesTitle": "Dibina mengikut pergerakan logistik.",
-  "modules": [
-    ["Tempahan & sebut harga", "Satukan permintaan sebut harga dan aliran tempahan."],
-    ["Penjejakan penghantaran", "Pantau kemajuan penghantaran melalui pandangan operasi bersama."],
-    ["Dokumentasi", "Hubungkan dokumen penghantaran dengan kerja berkaitan."],
-    ["Rangkaian rakan", "Selaraskan urusan dengan individu dan perniagaan dalam rangkaian anda."],
+  "solutionsLabel": "PENYELESAIAN KAMI",
+  "solutionsTitle": "Pengangkutan barang, logistik\n& rantaian bekalan bersepadu.",
+  "solutionsIntro": "Dipacu teknologi. Disokong rakan. Terhubung secara global.",
+  "solutionsText": "Dari asal hingga destinasi akhir, ARV Tech menyelaraskan pergerakan kargo dan maklumat di sekelilingnya — menggabungkan perkhidmatan logistik dengan platform digital kami sendiri.",
+  "servicesLabel": "PENGANGKUTAN & LOGISTIK",
+  "servicesTitle": "Penyelesaian pengangkutan barang & logistik bersepadu.",
+  "services": [
+    ["Pengangkutan Laut", "FCL & LCL"],
+    ["Pengangkutan Udara", "Kargo kritikal masa"],
+    ["Penyelarasan Import & Eksport", "Dokumentasi & aliran perdagangan"],
+    ["Pelepasan Kastam", "Melalui rakan berlesen yang dilantik"],
+    ["Trak & Haulage", "Domestik & rentas sempadan"],
+    ["Pergudangan", "Penyelarasan penyimpanan"],
+    ["Pengedaran", "Pengurusan pengedaran"],
+    ["Kargo Projek", "Saiz luar biasa & muatan berat"],
+    ["Logistik Pintu ke Pintu", "Satu titik penyelarasan"],
+    ["Logistik Rentas Sempadan", "Ketersambungan serantau"]
+  ],
+  "modelLabel": "MODEL OPERASI",
+  "modelHeading": "Dipacu Teknologi. Disokong Rakan. Terhubung Secara Global.",
+  "modelText": "ARV Tech mengurus hubungan pelanggan, aturan komersial, sebut harga, penyelarasan penghantaran dan pengurusan penyampaian perkhidmatan secara keseluruhan.",
+  "modelNote": "Rakan penghantaran berlesen menjalankan aktiviti penghantaran yang dikawal selia dan pelepasan kastam di mana berkenaan.",
+  "chainLabel": "MENGHUBUNGKAN RANTAIAN BEKALAN",
+  "chainTitle": "Dari pergerakan kargo awal hingga penghantaran akhir.",
+  "chainText": "ARV Tech menyokong perniagaan melalui perkhidmatan logistik yang diselaraskan dan penyelesaian rantaian bekalan yang disokong rakan.",
+  "chainLayer": "Lapisan Penyelarasan & Pengurusan ARV Tech",
+  "chainStages": [
+    "Asal",
+    "Pengangkutan",
+    "Pelabuhan / Lapangan Terbang",
+    "Pergudangan",
+    "Pengedaran",
+    "Destinasi Akhir"
+  ],
+  "chainCapabilities": [
+    "Penyelarasan pergudangan dan penyimpanan",
+    "Pengurusan pengedaran",
+    "Penyelarasan pemenuhan kargo",
+    "Penyelarasan inventori",
+    "Aturan pengangkutan domestik",
+    "Penyelarasan rantaian bekalan antarabangsa",
+    "Pengurusan rangkaian rakan logistik"
+  ],
+  "platformLabel": "OPERASI PENGANGKUTAN BERTERASKAN AI",
+  "platformTitle": "ARV Freight",
+  "platformIntro": "Memperkasa masa depan pengangkutan barang dengan kecerdasan buatan.",
+  "platformText": "ARV Freight ialah sistem operasi AI untuk ejen penghantaran moden — urus penghantaran, automasikan dokumentasi, lancarkan operasi dan gembirakan pelanggan, semuanya dalam satu platform awan.",
+  "platformLinks": ["Layari arvfreight.com", "Hubungi ARV Tech"],
+  "platformPerks": [
+    "Bayaran pertama meliputi 60 hari",
+    "Mula guna dalam masa kurang seminggu",
+    "Batal bila-bila masa"
+  ],
+  "switchLabel": "KENAPA PASUKAN BERTUKAR",
+  "switchTitle": "Tamatkan kekalutan operasi pengangkutan.",
+  "switchText": "Cara lama dengan e-mel, PDF dan hamparan mahal, lambat dan mudah silap. ARV Freight menggantikannya dengan model operasi berteraskan AI yang benar-benar digunakan oleh pasukan anda.",
+  "beforeLabel": "SEBELUM · MANUAL & BERSELERAK",
+  "afterLabel": "SELEPAS · ARV FREIGHT",
+  "before": [
+    ["Kertas kerja manual", "BL, invois dan permit ditaip dengan tangan."],
+    ["Lambakan e-mel", "Status tenggelam dalam 200 mesej berantai."],
+    ["Keterlihatan lemah", "Tiada satu sumber maklumat penghantaran yang sahih."],
+    ["Kemas kini lambat", "Pelanggan terpaksa mengejar status."],
+    ["Kucar-kacir hamparan", "Operasi bergantung pada berbelas hamparan yang rapuh."],
+    ["Sistem terputus", "Kewangan, operasi dan CRM tidak berhubung."],
+    ["Risiko pematuhan", "Kesilapan kod HS dan kastam membazir masa berhari-hari."]
+  ],
+  "after": [
+    "Dokumen penghantaran dijana dengan satu klik",
+    "Pembantu e-mel AI mendraf setiap balasan",
+    "Penjejak penghantaran langsung untuk laut, udara dan darat",
+    "Kemas kini status masa nyata untuk pasukan anda",
+    "Satu pangkalan data operasi bersepadu",
+    "CRM, kewangan, gudang dan analitik terbina dalam",
+    "Pengesahan kod HS dan dokumen oleh AI"
+  ],
+  "suiteLabel": "RANGKAIAN PRODUK",
+  "suiteTitle": "Setiap langkah pengangkutan, disatukan dalam satu platform AI.",
+  "suiteText": "Dari sebut harga pertama hingga invois terakhir — sebut harga, tempahan, dokumentasi, penjejakan, kewangan, gudang, CRM dan analitik semuanya dalam ARV Freight.",
+  "suite": [
     [
-      "Papan pemuka analitik",
-      "Gunakan maklumat operasi untuk keputusan perniagaan yang lebih jelas."
+      "Dokumen",
+      "BL, AWB, invois, senarai pembungkusan, COO, permit dan borang kastam — dijana dan disahkan secara automatik."
+    ],
+    [
+      "Sebut Harga",
+      "Cipta, kongsi, simpan versi dan tukar sebut harga kepada tempahan, dengan kelulusan pelanggan terbina dalam."
+    ],
+    ["Tempahan", "Tempahan laut, udara, LCL, FCL dan lori dalam satu aliran kerja."],
+    [
+      "Penjejakan Penghantaran",
+      "Status, ramalan ETA dan amaran pengecualian untuk laut, udara dan darat."
+    ],
+    ["Kewangan", "Bil, kos, invois, GP, akaun belum terima dan belum bayar dalam satu lejar."],
+    ["Gudang", "Inventori, pergerakan kontena dan status kargo merentasi rangkaian anda."],
+    [
+      "CRM",
+      "Pelanggan, prospek dan saluran jualan yang benar-benar dikemas kini oleh pasukan operasi."
+    ],
+    [
+      "Analitik AI",
+      "Maklumat hasil, penghantaran, GP dan pelanggan dengan soalan dalam bahasa biasa."
     ]
   ],
-  "editable": "Modul contoh · boleh diperhalusi",
-  "how": "Daripada hubungan kepada penyelarasan.",
+  "lunaLabel": "LUNA AI",
+  "lunaTitle": "Kenali Luna, ejen penghantaran kanan yang sedia 24/7.",
+  "lunaText": "Panduan segera tentang pematuhan, kod HS, rejim kastam, incoterms dan dokumen — berdasarkan sejarah penghantaran anda sendiri.",
+  "lunaPoints": [
+    "Antara muka sembang dilatih untuk operasi pengangkutan",
+    "Merujuk sumber kastam dan kod HS",
+    "Menyerahkan kepada pasukan anda bila tidak pasti"
+  ],
+  "lunaStatus": "Dalam talian · dilatih dengan operasi anda",
+  "lunaChat": [
+    "Kod HS apa untuk power bank lithium-ion ke Jerman?",
+    "Kebanyakan power bank 10,000mAh di bawah HS 8507.60. Penghantaran udara juga perlukan dokumen barang berbahaya UN 3480. Nak saya draf?"
+  ],
+  "lunaNote": "Contoh perbualan.",
+  "modulesLabel": "EJEN AI",
+  "modulesTitle": "Kenali pasukan logistik AI anda.",
+  "modulesText": "Enam ejen AI khusus bekerja bersama pasukan anda — sentiasa aktif, sentiasa belajar, sentiasa memahami konteks penghantaran, pelanggan dan kewangan anda.",
+  "agentStatus": "Aktif",
+  "modules": [
+    ["Pengurus Operasi AI", "Menyelaras tempahan, dokumen dan status merentasi operasi."],
+    ["Pegawai Dokumentasi AI", "Mendraf dan mengesahkan BL, AWB, invois dan permit."],
+    ["Pembantu Kastam AI", "Panduan kod HS, dokumen DG dan nasihat rejim kastam."],
+    ["Pembantu Kewangan AI", "Kos, penjanaan invois, akaun belum terima dan analisis GP."],
+    [
+      "Sokongan Pelanggan AI",
+      "Menjawab soalan tentang penghantaran, dokumen dan kastam, dan menyerahkan bila perlu."
+    ],
+    ["Pembantu Analitik AI", "Tanya dalam bahasa biasa — dapatkan carta dan maklumat."]
+  ],
+  "capabilitiesLabel": "SEMBILAN KEUPAYAAN AI, SATU PLATFORM",
+  "capabilities": [
+    "Pembantu Penghantaran AI",
+    "Freight Chat",
+    "Cadangan Kod HS",
+    "Pengesahan Dokumen",
+    "Pengesanan Perbelanjaan",
+    "Ramalan ETA",
+    "Pembantu E-mel",
+    "Automasi Aliran Kerja",
+    "Pengesanan Risiko Kargo"
+  ],
+  "workflowLabel": "ALIRAN KERJA HUJUNG KE HUJUNG",
+  "workflowTitle": "Dari sebut harga ke laporan — automatik dalam satu laluan.",
+  "workflowText": "ARV Freight membimbing setiap penghantaran melalui lapan peringkat, dengan semakan AI di antara setiap serahan.",
+  "workflowStages": [
+    "Sebut Harga",
+    "Tempahan",
+    "Dokumentasi",
+    "Kastam",
+    "Penghantaran",
+    "Serahan",
+    "Invois",
+    "Laporan"
+  ],
+  "audienceLabel": "UNTUK SEMUA SAIZ",
+  "audienceTitle": "Satu platform untuk setiap pemain dalam rantaian bekalan.",
+  "audienceText": "Dari pasukan PKS yang mengurus beberapa penghantaran seminggu hingga syarikat besar yang menyelaras ribuan kontena, ARV Freight menyesuaikan diri dengan model operasi anda.",
+  "audiences": [
+    "Ejen penghantaran",
+    "Penyedia logistik",
+    "Syarikat perkapalan",
+    "Pengimport & pengeksport",
+    "Broker kastam",
+    "PKS & korporat"
+  ],
+  "securityLabel": "KESELAMATAN KORPORAT",
+  "securityTitle": "Dibina untuk pematuhan, sedia untuk korporat.",
+  "security": [
+    ["Akses berasaskan peranan", "Kebenaran terperinci mengikut pasukan, modul dan rekod."],
+    ["Penyulitan hujung ke hujung", "AES-256 semasa disimpan, TLS 1.3 semasa dihantar."],
+    ["Jejak audit", "Setiap tindakan direkod dan boleh dieksport."],
+    ["Sandaran & pemulihan", "Pemulihan titik masa merentasi infrastruktur berbilang rantau."],
+    ["Sedia SSO · API dahulu", "Sedia SAML/OIDC, dengan API REST dan webhook."]
+  ],
+  "how": "Daripada enam ejen AI kepada satu sistem autonomi.",
   "platformSteps": [
-    ["Hubungkan rangkaian anda", "Satukan operasi dan ekosistem anda."],
-    ["Urus aliran kerja", "Selaraskan tempahan, dokumen dan penghantaran."],
-    ["Lihat gambaran menyeluruh", "Akses keterlihatan bersama merentasi koridor perdagangan."]
+    ["Ejen AI khusus", "Enam ejen AI khusus menyokong aliran kerja pengangkutan yang berbeza."],
+    [
+      "Kecerdasan terhubung",
+      "Ejen berkongsi konteks merentasi sebut harga, penghantaran, dokumen dan laporan."
+    ],
+    [
+      "Freight OS Autonomi",
+      "Visi teknologi kami: satu Sistem Operasi Pengangkutan Barang Autonomi."
+    ]
   ],
   "dashboardTitle": "Gambaran operasi",
   "dashboardBadge": "PRATONTON ILUSTRASI",
-  "dashboardNav": ["Ringkasan", "Penghantaran", "Dokumen", "Rangkaian"],
-  "dashboardStats": ["Penghantaran aktif", "Dalam transit", "Dokumen tersedia"],
+  "dashboardNav": ["Gambaran", "Penghantaran", "Dokumen", "Ejen AI"],
+  "dashboardStats": ["Penghantaran aktif", "Dalam transit", "Dokumen sedia"],
   "dashboardTable": ["Rujukan", "Koridor perdagangan", "Status"],
   "dashboardRows": [
     ["DEMO-001", "Malaysia → China", "Dalam transit"],
-    ["DEMO-002", "China → ASEAN", "Ditempah"],
-    ["DEMO-003", "Malaysia → ASEAN", "Dokumentasi"]
+    ["DEMO-002", "Malaysia → ASEAN", "Ditempah"],
+    ["DEMO-003", "Malaysia → Asia Tengah", "Dokumentasi"]
   ],
-  "dashboardNote": "Papan pemuka konsep — data contoh, bukan metrik sebenar.",
-  "techLabel": "KEPINTARAN TERHUBUNG",
-  "techTitle": "Keterlihatan melangkaui sempadan.",
-  "techIntro": "Menghubungkan kargo fizikal dengan maklumat digital.",
-  "techText": "Daripada lokasi hingga keadaan, teknologi kami bertujuan menjadikan logistik lebih jelas, terhubung dan bertanggungjawab.",
+  "dashboardNote": "Papan pemuka konsep — data sampel, bukan metrik platform sebenar.",
+  "techLabel": "TEKNOLOGI & INOVASI DIGITAL",
+  "techTitle": "Membina infrastruktur\ndigital kami.",
+  "techIntro": "Strategi pembangunan teknologi dwi-landasan.",
+  "techText": "ARV Tech menggabungkan inovasi teknologi komersial dengan infrastruktur digital dalaman proprietari — dibangunkan secara bertanggungjawab, dengan penekanan pada kebolehpercayaan, akauntabiliti dan nilai operasi.",
+  "tracksLabel": "STRATEGI DWI-LANDASAN",
+  "tracksTitle": "Inovasi komersial. Infrastruktur dalaman.",
+  "techFocus": [
+    "Pengoptimuman dipacu AI",
+    "Automasi aliran kerja pintar",
+    "Ketelusan blockchain",
+    "Platform digital twin"
+  ],
+  "tracks": [
+    [
+      "Platform Teknologi Komersial",
+      "ARV Freight",
+      "Sistem Pengurusan Pengangkutan Barang berkuasa AI yang direka untuk industri pengangkutan dan logistik.",
+      "SaaS B2B luaran"
+    ],
+    [
+      "Aplikasi Digital Dalaman",
+      "TidyLead",
+      "CRM berkuasa AI proprietari yang menyokong pengurusan prospek, hubungan pelanggan, pembangunan perniagaan dan aliran kerja jualan dalaman.",
+      "Kegunaan pasukan dalaman"
+    ],
+    [
+      "Aplikasi Digital Dalaman",
+      "HRMS",
+      "Sistem Pengurusan Sumber Manusia proprietari yang menyokong maklumat pekerja, pentadbiran HR dan penyelarasan tenaga kerja.",
+      "Kegunaan pasukan dalaman"
+    ]
+  ],
+  "rndLabel": "PENYELIDIKAN & PEMBANGUNAN",
+  "rndTitle": "Menghubungkan kargo fizikal dengan kecerdasan digital.",
+  "rndText": "Selain platform AI kami, kami sedang menyelidik peranti terhubung yang membawa data lokasi, keadaan dan integriti ke dalam aliran kerja logistik.",
   "iotTitle": "Penjejakan IoT GPS + suhu",
-  "iotText": "Isyarat lokasi dan suhu memberi pasukan logistik pandangan lebih jelas terhadap kargo bergerak. Bagi rantaian sejuk, keterlihatan keadaan menyokong keputusan yang lebih bermaklumat.",
+  "iotText": "Isyarat lokasi dan suhu memberi pasukan logistik pandangan lebih jelas tentang kargo yang sedang bergerak. Untuk operasi rantaian sejuk, keterlihatan keadaan menyokong keputusan yang lebih berinformasi.",
   "iotTags": ["Lokasi GPS", "Keterlihatan suhu", "Kegunaan rantaian sejuk"],
   "sealTitle": "sm4rtSeal",
   "rnd": "Dalam R&D",
-  "sealText": "Penyelidikan meterai pintar kami meneroka integriti dan keterlihatan kargo terhubung. Masih dalam penyelidikan dan pembangunan; belum tersedia secara komersial.",
+  "sealText": "Penyelidikan smart-seal kami meneroka lapisan terhubung untuk integriti dan keterlihatan kargo. Kini dalam penyelidikan dan pembangunan; bukan produk yang tersedia secara komersial.",
   "visionTitle": "Visi logistik terhubung",
-  "visionText": "Peranti, platform dan rakan koridor sebagai satu ekosistem — membentuk gambaran operasi yang lebih menyeluruh.",
-  "diagram": ["Kargo & peranti", "Sambungan selamat", "ARV Freight OS", "Keterlihatan operasi"],
-  "ecoLabel": "EKOSISTEM KORIDOR",
-  "ecoTitle": "Akar tempatan. Jangkauan serantau.",
-  "ecoIntro": "Visi perdagangan Malaysia–China–ASEAN yang terhubung.",
-  "ecoText": "Terokai rantau utama ekosistem koridor kami, dengan Malaysia sebagai hab teknologi dan penyelarasan.",
+  "visionText": "Peranti, platform AI dan rakan logistik bergerak sebagai satu ekosistem — menukar peristiwa terasing kepada gambaran operasi yang lebih lengkap.",
+  "diagram": ["Kargo & peranti", "Ketersambungan selamat", "ARV Freight", "Keterlihatan operasi"],
+  "ecoLabel": "FOKUS PASARAN KAMI",
+  "ecoTitle": "Akar tempatan.\nJangkauan serantau.",
+  "ecoIntro": "Menghubungkan perdagangan serantau dan antarabangsa.",
+  "ecoText": "Kami mengukuhkan ketersambungan antarabangsa melalui hubungan operasi tempatan, pelaksanaan logistik yang disokong rakan dan penyelarasan dipacu teknologi.",
   "regions": [
     [
       "Malaysia",
-      "Hab teknologi & penyelarasan",
-      "Lokasi ARV Tech dan ARV Freight OS yang dihoskan di Malaysia."
+      "Pasaran utama & pangkalan perniagaan",
+      "Rumah kepada ARV Tech di Kuala Lumpur — tempat hubungan pelanggan, penyelarasan rakan dan penyampaian teknologi bersatu."
     ],
     [
       "China",
-      "Yunnan · Shandong",
-      "Fokus serantau menghubungkan rangkaian perdagangan China dengan Malaysia dan ASEAN."
+      "Koridor 1 · Koridor strategik utama",
+      "Malaysia ↔ China: pengangkutan rentas sempadan, pemudahcaraan perdagangan, kerjasama operasi tempatan dan ketersambungan logistik."
     ],
     [
       "ASEAN",
-      "Akses serantau terhubung",
-      "Visi ekosistem yang mendekatkan pemain logistik Asia Tenggara."
+      "Koridor 3 · Pengembangan serantau",
+      "Malaysia ↔ ASEAN: penyelarasan logistik, ketersambungan perdagangan dan peluang rantaian bekalan."
     ],
     [
       "Asia Tengah",
-      "Kazakhstan · Akan Datang",
-      "Fokus koridor masa depan. Pengembangan masih dirancang, bukan perkhidmatan aktif."
+      "Koridor 2 · Koridor pembangunan",
+      "Malaysia ↔ Kazakhstan / Asia Tengah: ketersambungan logistik antarabangsa, aturan rakan strategik dan peluang perdagangan serantau."
     ]
   ],
-  "modelTitle": "Hubungan lebih kukuh. Peluang bersama.",
+  "modelTitle": "Membina ekosistem perkongsian yang terhubung.",
   "models": [
     [
-      "Rakan Operasi Tempatan",
-      "Pengetahuan pasaran serantau dan penyelarasan tempatan melalui teknologi bersama."
+      "Rakan Logistik & Operasi",
+      "Syarikat penghantaran berlesen, syarikat perkapalan, pengendali pengangkutan dan haulage, serta pengendali pergudangan."
     ],
     [
-      "Rakan Perkhidmatan",
-      "Kepakaran logistik dan gudang untuk ekosistem koridor yang lebih terhubung."
+      "Rakan Teknologi & Digital",
+      "Penyedia teknologi AI dan perisian, penyedia infrastruktur digital dan rakan integrasi teknologi."
+    ],
+    [
+      "Rakan Strategik Antarabangsa",
+      "Rakan perniagaan serantau, pengendali logistik rentas sempadan dan kolaborator perdagangan antarabangsa."
+    ],
+    [
+      "Ekosistem Kerajaan & Institusi",
+      "Agensi pelaburan dan pembangunan perdagangan, institusi ekonomi digital, GLC dan pihak berkuasa pelabuhan."
     ]
   ],
+  "partnershipNote": "Perkongsian dibangunkan melalui hubungan perniagaan sedia ada, kerjasama operasi, perjanjian rasmi di mana berkenaan, dan perbincangan strategik yang berterusan.",
   "selectRegion": "Pilih rantau untuk diterokai",
   "aboutLabel": "TENTANG ARV TECH",
-  "aboutTitle": "Teknologi dengan\ntujuan rentas sempadan.",
-  "aboutIntro": "Syarikat teknologi Malaysia untuk rantau yang terhubung.",
-  "aboutText": "ARV Tech Sdn Bhd ialah pembangun teknologi di sebalik ARV Freight. Berpangkalan di Selangor, Malaysia, kami membina infrastruktur digital yang membuka akses koridor perdagangan serantau kepada pemain logistik.",
-  "mission": "Misi kami",
-  "missionText": "Memudahkan akses rentas sempadan melalui teknologi terhubung, keterlihatan bersama dan kerjasama serantau.",
-  "vision": "Visi kami",
-  "visionAbout": "Ekosistem logistik yang tidak membiarkan sempadan mengehadkan peluang.",
-  "valuesTitle": "Prinsip di sebalik platform.",
-  "values": [
-    ["Hubungan", "Merapatkan teknologi, manusia dan pasaran."],
-    ["Kejelasan", "Memudahkan kerumitan untuk difahami dan ditangani."],
-    ["Kerjasama", "Membina nilai berkekalan melalui aspirasi bersama."]
+  "aboutTitle": "Ekosistem logistik &\nteknologi bersepadu.",
+  "aboutIntro": "Menghubungkan Perdagangan. Memperkasa Logistik. Memacu Inovasi.",
+  "aboutText": "ARV Tech Sdn. Bhd. ialah syarikat ekosistem logistik dan teknologi bersepadu Malaysia yang memberi tumpuan kepada menghubungkan operasi logistik, inovasi digital dan penyelesaian perdagangan antarabangsa. Melalui platform teknologi, aturan perkhidmatan logistik dan hubungan perniagaan strategik, ARV Tech berhasrat meningkatkan kecekapan operasi, mengukuhkan penyelarasan rantaian bekalan dan memudahkan perdagangan rentas sempadan.",
+  "factsLabel": "PROFIL SYARIKAT",
+  "facts": [
+    ["Syarikat", "ARV Tech Sdn. Bhd."],
+    ["No. Pendaftaran", "202601041009 (1703104-D)"],
+    ["Diperbadankan", "7 Oktober 2026"],
+    ["Negara", "Malaysia"],
+    ["Ibu Pejabat", "Menara Worldwide, Kuala Lumpur"]
   ],
-  "leadership": "Kepimpinan kami",
-  "leadershipText": "Profil kepimpinan akan ditambah di sini.",
-  "leaderName": "[Nama pemimpin]",
-  "leaderRole": "[Jawatan]",
-  "photo": "RUANG FOTO",
-  "relationshipTitle": "Teknologi dan operasi. Peranan berbeza, saling terhubung.",
-  "relationshipText": "ARV Tech Sdn Bhd membangunkan teknologi di sebalik ARV Freight. Syarikat saudaranya, Arventure Global (M) Sdn Bhd, mengendalikan operasi pengangkutan dan logistik. Kedua-duanya ialah entiti berasingan dari segi undang-undang.",
+  "mission": "Misi kami",
+  "missionPoints": [
+    "Membangunkan teknologi digital dan berkuasa AI yang inovatif.",
+    "Menyepadukan operasi logistik melalui platform pintar.",
+    "Memudahkan perdagangan rentas sempadan dan penyelarasan rantaian bekalan yang cekap.",
+    "Membina perkongsian strategik merentasi pasaran tempatan dan antarabangsa."
+  ],
+  "vision": "Visi kami",
+  "visionAbout": "Menjadi penyedia ekosistem logistik dipacu teknologi yang terkemuka, membolehkan perdagangan global yang pintar, bersepadu dan lancar.",
+  "valuesLabel": "NILAI KAMI",
+  "valuesTitle": "Lima nilai. Satu cara bekerja.",
+  "values": ["Inovasi", "Integriti", "Integrasi", "Kecemerlangan", "Kerjasama"],
+  "commitmentTitle": "Komitmen korporat kami.",
+  "commitments": [
+    [
+      "Tadbir Urus Korporat & Akauntabiliti",
+      "Menggalakkan pengurusan yang bertanggungjawab, ketelusan dan akauntabiliti dalam operasi perniagaan."
+    ],
+    [
+      "Pematuhan Peraturan",
+      "Beroperasi selaras dengan undang-undang, peraturan dan keperluan industri yang berkaitan."
+    ],
+    [
+      "Perlindungan Data & Keselamatan Siber",
+      "Mengutamakan kerahsiaan, integriti dan keselamatan maklumat perniagaan dan pelanggan."
+    ],
+    [
+      "AI & Teknologi Bertanggungjawab",
+      "Membangun dan menggunakan teknologi digital serta penyelesaian AI secara bertanggungjawab, dengan penekanan pada kebolehpercayaan, akauntabiliti dan nilai operasi."
+    ],
+    [
+      "Pembangunan Perniagaan Mampan",
+      "Membina hubungan perniagaan jangka panjang, mengukuhkan keupayaan operasi dan menyokong pertumbuhan mampan."
+    ]
+  ],
+  "leadership": "Kenali kepimpinan kami",
+  "leadershipText": "Pasukan yang membina ekosistem logistik dan teknologi bersepadu ARV Tech.",
+  "leaderRoles": [
+    "Pengasas & Ketua Pegawai Eksekutif",
+    "Pengasas Bersama & Ketua Pegawai Teknologi",
+    "Naib Pengurus Operasi",
+    "Ketua Kewangan"
+  ],
+  "relationshipTitle": "Membina ekosistem logistik dan teknologi bersepadu.",
+  "relationshipText": "Kami menghubungkan perniagaan, memudahkan perdagangan dan membantu memperkasa masa depan logistik global — dengan ARV Freight sebagai platform AI utama kami.",
   "partnerLabel": "BINA BERSAMA KAMI",
   "partnerTitle": "Visi bersama.\nEkosistem lebih kukuh.",
   "partnerIntro": "Mari membuka koridor peluang seterusnya.",
-  "partnerText": "Kami mengalu-alukan perbincangan dengan syarikat teknologi, pengendali tempatan, penyedia perkhidmatan dan pelabur yang berkongsi aspirasi perdagangan rentas sempadan terhubung.",
+  "partnerText": "Kami mengalu-alukan perbincangan dengan pengendali logistik, syarikat teknologi, rakan perdagangan antarabangsa dan institusi yang berkongsi aspirasi perdagangan rentas sempadan terhubung.",
   "partnerTypes": [
-    ["Rakan Teknologi", "Terokai integrasi, penyelesaian terhubung dan teknologi pelengkap."],
-    ["Rakan Operasi Tempatan", "Sumbangkan kepakaran serantau kepada ekosistem koridor digital."],
     [
-      "Rakan Logistik & Perkhidmatan Gudang",
-      "Hubungkan keupayaan perkhidmatan anda dengan peluang ekosistem baharu."
+      "Rakan Logistik & Operasi",
+      "Ejen penghantaran berlesen, syarikat perkapalan, pengendali pengangkutan, haulage dan pergudangan."
     ],
-    ["Pelabur Strategik", "Terokai visi jangka panjang teknologi logistik dan akses serantau."]
+    [
+      "Rakan Teknologi & Digital",
+      "Penyedia AI dan perisian, infrastruktur digital dan rakan integrasi teknologi."
+    ],
+    [
+      "Rakan Strategik Antarabangsa",
+      "Rakan perniagaan serantau, pengendali logistik rentas sempadan dan kolaborator perdagangan."
+    ],
+    [
+      "Kerajaan & Institusi",
+      "Agensi pembangunan perdagangan, institusi ekonomi digital, GLC dan pihak berkuasa pelabuhan."
+    ]
   ],
   "formTitle": "Mulakan perbincangan",
   "formText": "Kongsikan perniagaan anda dan bentuk kerjasama yang diingini.",

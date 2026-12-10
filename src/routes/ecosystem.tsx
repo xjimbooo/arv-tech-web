@@ -4,8 +4,8 @@ import { pageHead } from "@/lib/page-head";
 export const Route = createFileRoute("/ecosystem")({
   head: () =>
     pageHead(
-      "Malaysia–China–ASEAN Ecosystem",
-      "Discover ARV Tech’s Malaysia–China–ASEAN corridor ecosystem and planned Central Asia expansion.",
+      "Market Focus & Trade Corridors",
+      "ARV Tech’s market focus and trade corridors across Malaysia, China, ASEAN and Kazakhstan / Central Asia, and its partnership ecosystem.",
     ),
   component: EcosystemPage,
 });
