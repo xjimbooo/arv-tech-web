@@ -30,3 +30,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Project uses bun (bun.lock); ignore npm lockfile from local installs
+package-lock.json
