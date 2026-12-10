@@ -10,7 +10,7 @@
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
-  --primary: oklch(0.83 0.15 205);
+  --primary: oklch(0.932804735 0.182139984 121.498116737);
   --primary-foreground: oklch(0.15 0.035 250);
   --secondary: oklch(0.22 0.035 258);
   --secondary-foreground: var(--foreground);
@@ -27,7 +27,7 @@
   --land: oklch(0.5 0.055 228);
   --panel: oklch(0.19 0.035 258 / 0.6);
   --band: oklch(0.17 0.035 260);
-  --glow: 0 0 28px oklch(0.83 0.15 205 / 0.1);
+  --glow: 0 0 28px oklch(0.932804735 0.182139984 121.498116737 / 0.1);
   --header: oklch(0.145 0.032 260 / 0.88);
 }
 @theme inline {
