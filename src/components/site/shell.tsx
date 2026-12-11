@@ -16,15 +16,7 @@ export { CONTACT_EMAIL, WHATSAPP_URL } from "@/lib/contact";
 export function Brand() {
   return (
     <Link to="/" className="brand" aria-label="ARV Tech home">
-      <span className="brand-symbol">
-        <i />
-        <i />
-        <i />
-      </span>
-      <span>
-        ARV<span className="brand-tech"> TECH</span>
-        <small>GLOBAL ACCESS. CONNECTED.</small>
-      </span>
+      <img className="brand-logo" src="/logo.png" alt="ARV Tech" width={520} height={200} />
     </Link>
   );
 }

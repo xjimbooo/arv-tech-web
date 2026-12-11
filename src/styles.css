@@ -3653,3 +3653,25 @@ body {
 .compare-after li:last-child {
   border-bottom: 0;
 }
+
+/* Company logo */
+.brand-logo {
+  display: block;
+  height: 44px;
+  width: auto;
+  transition:
+    transform 0.4s var(--ease-out),
+    filter 0.4s;
+}
+.brand:hover .brand-logo {
+  transform: translateY(-1px);
+  filter: drop-shadow(0 0 14px color-mix(in oklab, var(--primary) 45%, transparent));
+}
+.site-footer .brand-logo {
+  height: 52px;
+}
+@media (max-width: 640px) {
+  .brand-logo {
+    height: 36px;
+  }
+}
