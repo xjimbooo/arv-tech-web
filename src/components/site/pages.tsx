@@ -54,6 +54,7 @@ import {
   Warehouse,
   Workflow,
   X,
+  Trophy,
   type LucideIcon,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -144,6 +145,31 @@ function LinkCards({ items, icons }: { items: LinkCard[]; icons: LucideIcon[] })
         );
       })}
     </div>
+  );
+}
+
+function Awards() {
+  const { t } = useLanguage();
+  return (
+    <section className="section awards-section">
+      <div className="container">
+        <Reveal>
+          <SectionHeading label={t.awardsLabel} title={t.awardsTitle} />
+        </Reveal>
+        <div className="awards-grid">
+          {t.awards.map((a, i) => (
+            <Reveal className="award-card spotlight" key={a[1]} delay={i * 0.12}>
+              <Trophy aria-hidden />
+              <div>
+                <strong>{a[0]}</strong>
+                <h3>{a[1]}</h3>
+                <p>{a[2]}</p>
+              </div>
+            </Reveal>
+          ))}
+        </div>
+      </div>
+    </section>
   );
 }
 
@@ -295,6 +321,7 @@ export function HomePage() {
           ))}
         </div>
       </section>
+      <Awards />
       <section className="section">
         <div className="container">
           <Reveal>
@@ -1011,6 +1038,7 @@ export function AboutPage() {
           </dl>
         </Reveal>
       </section>
+      <Awards />
       <section className="section alternate-band">
         <div className="container two-columns">
           <Reveal className="mission-block">

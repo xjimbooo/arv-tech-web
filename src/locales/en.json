@@ -532,5 +532,19 @@
     ]
   ],
   "toolsNote": "Results are a guide only. Always confirm with JKDM or a licensed customs agent before you declare.",
-  "quoteCta": "Request a quote"
+  "quoteCta": "Request a quote",
+  "awardsLabel": "RECOGNITION",
+  "awardsTitle": "Recognition for ARV Freight and the team behind it.",
+  "awards": [
+    [
+      "Top 8 Finalist",
+      "Selangor Deep Accelerator Programme (Deep-X)",
+      "Selangor Triple Accelerator Programme 2026, by Sidec"
+    ],
+    [
+      "Top 10 Finalist",
+      "MAIC Nexus Challenge 2026",
+      "Recognised for ARV Freight"
+    ]
+  ]
 }

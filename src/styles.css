@@ -3753,3 +3753,52 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* Recognition */
+.awards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.award-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  padding: 30px;
+  border: 1px solid var(--primary);
+  border-radius: 8px;
+  background:
+    radial-gradient(380px 200px at 0% 0%, var(--primary-soft), transparent 70%), var(--card);
+}
+.award-card > svg {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  color: var(--primary-hot);
+}
+.award-card strong {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+.award-card h3 {
+  font-size: 17px;
+  margin: 10px 0 6px;
+}
+.award-card p {
+  font-size: 13px;
+  margin: 0;
+}
+.awards-section + .section:not(.alternate-band) {
+  padding-top: 0;
+}
+@media (max-width: 760px) {
+  .awards-grid {
+    grid-template-columns: 1fr;
+  }
+  .award-card {
+    padding: 22px;
+    gap: 16px;
+  }
+}

@@ -545,5 +545,15 @@
     ]
   ],
   "toolsNote": "Keputusan adalah panduan sahaja. Sentiasa sahkan dengan JKDM atau ejen kastam berlesen sebelum membuat perisytiharan.",
-  "quoteCta": "Minta sebut harga"
+  "quoteCta": "Minta sebut harga",
+  "awardsLabel": "PENGIKTIRAFAN",
+  "awardsTitle": "Pengiktirafan untuk ARV Freight dan pasukan di sebaliknya.",
+  "awards": [
+    [
+      "Finalis 8 Teratas",
+      "Selangor Deep Accelerator Programme (Deep-X)",
+      "Selangor Triple Accelerator Programme 2026, anjuran Sidec"
+    ],
+    ["Finalis 10 Teratas", "MAIC Nexus Challenge 2026", "Pengiktirafan untuk ARV Freight"]
+  ]
 }
