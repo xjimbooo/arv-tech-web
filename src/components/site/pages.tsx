@@ -54,6 +54,7 @@ import {
   Warehouse,
   Workflow,
   X,
+  type LucideIcon,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "./language";
@@ -101,8 +102,12 @@ const workflowIcons = [
   BarChart3,
 ];
 const securityIcons = [KeyRound, Lock, ScrollText, DatabaseBackup, Fingerprint];
-const ARV_FREIGHT_URL = "https://www.arvfreight.com";
-const trackIcons = [Globe2, Handshake, Users];
+const ARV_FREIGHT_URL = "https://arvfreight.com";
+const QUOTE_URL = "https://inquiry.arvfreight.com";
+const trackIcons = [Globe2, Handshake, Users, Boxes];
+const suiteLinkIcons = [Users, Boxes, Handshake];
+const newsIcons = [Globe2, FileText, FileCheck2, Boxes, Handshake, KeyRound];
+const toolIcons = [Sparkles, ShieldCheck, FileText];
 const partnerGroupIcons = [Truck, Cpu, Globe2, Landmark];
 const commitmentIcons = [ShieldCheck, FileCheck2, ShieldCheck, BrainCircuit, Globe2];
 const team = [
@@ -111,6 +116,36 @@ const team = [
   { name: "Syed Putra", photo: "/team/syed-putra.jpg" },
   { name: "Noor Adzlin", photo: "/team/noor-adzlin.jpg" },
 ];
+
+type LinkCard = { date?: string; title: string; text: string; cta: string; href: string };
+
+function LinkCards({ items, icons }: { items: LinkCard[]; icons: LucideIcon[] }) {
+  return (
+    <div className="news-grid">
+      {items.map((n, i) => {
+        const Icon = icons[i] ?? Cpu;
+        return (
+          <Reveal className="news-card spotlight" key={n.title} delay={(i % 3) * 0.1}>
+            <div className="news-top">
+              <span className="service-icon">
+                <Icon size={20} />
+              </span>
+              {n.date && <span className="news-date">{n.date}</span>}
+            </div>
+            <h3>{n.title}</h3>
+            <p>{n.text}</p>
+            {n.href && (
+              <a className="card-link" href={n.href} target="_blank" rel="noreferrer">
+                {n.cta}
+                <ArrowUpRight size={17} />
+              </a>
+            )}
+          </Reveal>
+        );
+      })}
+    </div>
+  );
+}
 
 export function HomePage() {
   const { t } = useLanguage();
@@ -260,6 +295,23 @@ export function HomePage() {
           ))}
         </div>
       </section>
+      <section className="section">
+        <div className="container">
+          <Reveal>
+            <SectionHeading label={t.newsLabel} title={t.newsTitle} text={t.newsText} />
+          </Reveal>
+          <LinkCards
+            items={t.news.map(([date = "", title = "", text = "", cta = "", href = ""]) => ({
+              date,
+              title,
+              text,
+              cta,
+              href,
+            }))}
+            icons={newsIcons}
+          />
+        </div>
+      </section>
       <section className="section engagement-section">
         <div className="container">
           <SectionHeading title={t.engagement} text={t.engagementText} />
@@ -346,6 +398,11 @@ export function SolutionsPage() {
             <h3>{t.modelHeading}</h3>
             <p>{t.modelText}</p>
             <p className="model-note">{t.modelNote}</p>
+            <Button asChild className="quote-button">
+              <a href={QUOTE_URL} target="_blank" rel="noreferrer">
+                {t.quoteCta} <ArrowUpRight size={17} />
+              </a>
+            </Button>
           </Reveal>
         </div>
       </section>
@@ -681,6 +738,22 @@ export function PlatformPage() {
         </div>
       </section>
 
+      <section className="section tools-section">
+        <div className="container">
+          <SectionHeading label={t.toolsLabel} title={t.toolsTitle} text={t.toolsText} />
+          <LinkCards
+            items={t.tools.map(([title = "", text = "", cta = "", href = ""]) => ({
+              title,
+              text,
+              cta,
+              href,
+            }))}
+            icons={toolIcons}
+          />
+          <p className="fine-print">{t.toolsNote}</p>
+        </div>
+      </section>
+
       <section className="section alternate-band">
         <div className="container audience-layout">
           <div>
@@ -755,6 +828,36 @@ export function TechnologyPage() {
                 </Reveal>
               );
             })}
+          </div>
+        </div>
+      </section>
+      <section className="section signin-section">
+        <div className="container">
+          <Reveal>
+            <SectionHeading
+              label={t.suiteLinkLabel}
+              title={t.suiteLinkTitle}
+              text={t.suiteLinkText}
+            />
+          </Reveal>
+          <div className="chain chain-three">
+            <div className="chain-track">
+              <div className="chain-line" aria-hidden>
+                <i />
+              </div>
+              {t.suiteLink.map((s, i) => {
+                const Icon = suiteLinkIcons[i] ?? Cpu;
+                return (
+                  <div className="chain-stage" key={s[0]}>
+                    <span className="chain-node" style={d(i * 1600)}>
+                      <Icon />
+                    </span>
+                    <strong>{s[0]}</strong>
+                    <small>{s[1]}</small>
+                  </div>
+                );
+              })}
+            </div>
           </div>
         </div>
       </section>
@@ -987,12 +1090,7 @@ export function AboutPage() {
           <div>
             <h2>{t.relationshipTitle}</h2>
             <p>{t.relationshipText}</p>
-            <a
-              className="card-link"
-              href="https://www.arvfreight.com"
-              target="_blank"
-              rel="noreferrer"
-            >
+            <a className="card-link" href={ARV_FREIGHT_URL} target="_blank" rel="noreferrer">
               {t.sisterLink}
               <ArrowUpRight size={17} />
             </a>

@@ -54,7 +54,7 @@
     ["3", "Lapisan perniagaan bersepadu"],
     ["3", "Koridor perdagangan strategik"],
     ["4", "Rantau fokus pasaran"],
-    ["3", "Platform digital proprietari"]
+    ["4", "Platform digital proprietari"]
   ],
   "engagement": "Penglibatan & Kerjasama Industri",
   "engagementText": "Ekosistem yang dibina melalui hubungan perniagaan, kerjasama operasi dan perbincangan strategik.",
@@ -116,7 +116,7 @@
   "platformTitle": "ARV Freight",
   "platformIntro": "Memperkasa masa depan pengangkutan barang dengan kecerdasan buatan.",
   "platformText": "ARV Freight ialah sistem operasi AI untuk ejen penghantaran moden — urus penghantaran, automasikan dokumentasi, lancarkan operasi dan gembirakan pelanggan, semuanya dalam satu platform awan.",
-  "platformLinks": ["Layari arvfreight.com", "Hubungi ARV Tech"],
+  "platformLinks": ["Mohon akses awal", "Hubungi ARV Tech"],
   "platformPerks": [
     "Bayaran pertama meliputi 60 hari",
     "Mula guna dalam masa kurang seminggu",
@@ -286,19 +286,25 @@
     [
       "Platform Teknologi Komersial",
       "ARV Freight",
-      "Sistem Pengurusan Pengangkutan Barang berkuasa AI yang direka untuk industri pengangkutan dan logistik.",
-      "SaaS B2B luaran"
+      "Sistem Pengurusan Pengangkutan Barang berkuasa AI untuk industri pengangkutan dan logistik. Kini dibuka untuk akses awal, dengan alat percuma kod HS dan barang terhad untuk perdagangan Malaysia.",
+      "Akses awal · SaaS B2B"
     ],
     [
       "Aplikasi Digital Dalaman",
       "TidyLead",
-      "CRM berkuasa AI proprietari yang menyokong pengurusan prospek, hubungan pelanggan, pembangunan perniagaan dan aliran kerja jualan dalaman.",
+      "CRM berteraskan AI. Imbas kad perniagaan, biar AI mendraf susulan dan jejak setiap prospek — kini aplikasi web yang boleh dipasang di telefon dan desktop.",
       "Kegunaan pasukan dalaman"
     ],
     [
       "Aplikasi Digital Dalaman",
       "HRMS",
-      "Sistem Pengurusan Sumber Manusia proprietari yang menyokong maklumat pekerja, pentadbiran HR dan penyelarasan tenaga kerja.",
+      "Kehadiran, cuti, tuntutan, gaji dan notis staf di satu tempat, dengan layan diri untuk setiap pekerja.",
+      "Kegunaan pasukan dalaman"
+    ],
+    [
+      "Aplikasi Digital Dalaman",
+      "ERP",
+      "Gudang, bil, perakaunan dan pertanyaan pelanggan dalam satu sistem, dengan sebut harga digital yang boleh disemak dan ditandatangani pelanggan di telefon.",
       "Kegunaan pasukan dalaman"
     ]
   ],
@@ -459,5 +465,85 @@
   "emailUs": "E-mel kami",
   "messagePlaceholder": "Kongsikan minat kerjasama anda…",
   "menu": "Buka navigasi",
-  "close": "Tutup navigasi"
+  "close": "Tutup navigasi",
+  "suiteLinkLabel": "SATU LOG MASUK",
+  "suiteLinkTitle": "Tiga sistem dalaman. Satu akaun.",
+  "suiteLinkText": "ERP, HRMS dan TidyLead kini berkongsi satu log masuk. Kami menjalankan operasi sendiri dengan perisian yang kami bina.",
+  "suiteLink": [
+    ["HRMS", "Pekerja & gaji"],
+    ["ERP", "Operasi & kewangan"],
+    ["TidyLead", "Prospek & susulan"]
+  ],
+  "newsLabel": "PERKEMBANGAN TERKINI",
+  "newsTitle": "Apa yang sedang kami bina.",
+  "newsText": "Kemajuan terbaharu ARV Freight dan platform digital dalaman kami.",
+  "news": [
+    [
+      "Disember 2026",
+      "ARV Freight membuka akses awal",
+      "Pasukan pengangkutan kini boleh memohon jemputan ke platform atau menempah demo khusus.",
+      "Mohon akses awal",
+      "https://arvfreight.com"
+    ],
+    [
+      "Disember 2026",
+      "Minta sebut harga dalam talian",
+      "Satu borang untuk pengangkutan laut, udara dan darat atau ruang gudang, dengan muat naik dokumen. Pasukan kami membalas melalui e-mel atau WhatsApp.",
+      "Minta sebut harga",
+      "https://inquiry.arvfreight.com"
+    ],
+    [
+      "Tersedia sekarang",
+      "Alat kastam percuma untuk Malaysia",
+      "Cari kod HS berserta duti import dan SST, atau semak sama ada kargo anda dilarang atau terhad. Tidak perlu daftar.",
+      "Cuba Padanan Kod HS",
+      "https://arvfreight.com/hs-code-matcher"
+    ],
+    [
+      "Disember 2026",
+      "ERP dalaman kami mula beroperasi",
+      "Gudang, bil, perakaunan dan pertanyaan dalam satu sistem, dengan sebut harga yang boleh ditandatangani pelanggan di telefon.",
+      "",
+      ""
+    ],
+    [
+      "Disember 2026",
+      "TidyLead menjadi aplikasi web",
+      "CRM berteraskan AI kami kini boleh dipasang di telefon dan desktop, dan boleh dibuka walaupun di luar talian.",
+      "",
+      ""
+    ],
+    [
+      "Disember 2026",
+      "Satu log masuk untuk setiap pasukan",
+      "ERP, HRMS dan TidyLead kini dibuka dengan satu akaun staf.",
+      "",
+      ""
+    ]
+  ],
+  "toolsLabel": "ALAT PERCUMA",
+  "toolsTitle": "Cuba ARV Freight sebelum mendaftar.",
+  "toolsText": "Alat awam untuk pengimport dan pengeksport Malaysia.",
+  "tools": [
+    [
+      "Padanan Kod HS AI",
+      "Terangkan produk anda dalam bahasa biasa dan dapatkan kod HS Malaysia, duti import dan SST daripada tarif kastam rasmi (PDK 2025).",
+      "Cari kod HS",
+      "https://arvfreight.com/hs-code-matcher"
+    ],
+    [
+      "Barang larangan & terhad",
+      "Cari jadual import dan eksport JKDM mengikut kod HS atau produk untuk melihat lesen, permit atau kelulusan yang diperlukan.",
+      "Semak kargo anda",
+      "https://arvfreight.com/prohibited-goods"
+    ],
+    [
+      "Sebut harga pengangkutan & gudang",
+      "Beritahu kami apa yang dihantar dan ke mana. Pasukan kami membalas dengan sebut harga melalui e-mel atau WhatsApp.",
+      "Minta sebut harga",
+      "https://inquiry.arvfreight.com"
+    ]
+  ],
+  "toolsNote": "Keputusan adalah panduan sahaja. Sentiasa sahkan dengan JKDM atau ejen kastam berlesen sebelum membuat perisytiharan.",
+  "quoteCta": "Minta sebut harga"
 }

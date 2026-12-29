@@ -54,7 +54,7 @@
     ["3", "Integrated business layers"],
     ["3", "Strategic trade corridors"],
     ["4", "Market focus regions"],
-    ["3", "Proprietary digital platforms"]
+    ["4", "Proprietary digital platforms"]
   ],
   "engagement": "Industry Engagements & Collaborations",
   "engagementText": "An ecosystem built through business relationships, operational collaboration and strategic discussions.",
@@ -116,7 +116,7 @@
   "platformTitle": "ARV Freight",
   "platformIntro": "Powering the future of freight with artificial intelligence.",
   "platformText": "ARV Freight is the AI operating system for modern forwarders — manage shipments, automate documentation, streamline operations and delight customers, all in one cloud platform.",
-  "platformLinks": ["Visit arvfreight.com", "Talk to ARV Tech"],
+  "platformLinks": ["Request early access", "Talk to ARV Tech"],
   "platformPerks": ["First payment covers 60 days", "Onboard in under a week", "Cancel anytime"],
   "switchLabel": "WHY TEAMS SWITCH",
   "switchTitle": "Retire the chaos of freight ops.",
@@ -273,19 +273,25 @@
     [
       "Commercial Technology Platform",
       "ARV Freight",
-      "AI-powered Freight Management System designed for the freight and logistics industry.",
-      "External B2B SaaS"
+      "AI-powered Freight Management System designed for the freight and logistics industry. Now open for early access, with free HS code and restricted-goods tools for Malaysian trade.",
+      "Early access · B2B SaaS"
     ],
     [
       "Internal Digital Application",
       "TidyLead",
-      "Proprietary AI-powered CRM supporting lead management, customer relationships, business development and internal sales workflows.",
+      "AI-native CRM. Scan a business card, let AI draft the follow-up and track every lead — now an installable web app for phone and desktop.",
       "Internal team use"
     ],
     [
       "Internal Digital Application",
       "HRMS",
-      "Proprietary Human Resource Management System supporting employee information, HR administration and workforce coordination.",
+      "Attendance, leave, claims, payroll and staff notices in one place, with self-service for every employee.",
+      "Internal team use"
+    ],
+    [
+      "Internal Digital Application",
+      "ERP",
+      "Warehouse, billing, accounting and customer inquiries on one system, with digital quotations that customers can review and sign on their phone.",
       "Internal team use"
     ]
   ],
@@ -446,5 +452,85 @@
   "emailUs": "Email us",
   "messagePlaceholder": "Share your partnership interests…",
   "menu": "Open navigation",
-  "close": "Close navigation"
+  "close": "Close navigation",
+  "suiteLinkLabel": "ONE SIGN-IN",
+  "suiteLinkTitle": "Three internal systems. One account.",
+  "suiteLinkText": "Our ERP, HRMS and TidyLead now share a single sign-in. We run our own operations on the software we build.",
+  "suiteLink": [
+    ["HRMS", "People & payroll"],
+    ["ERP", "Operations & finance"],
+    ["TidyLead", "Leads & follow-up"]
+  ],
+  "newsLabel": "LATEST DEVELOPMENTS",
+  "newsTitle": "What we have been building.",
+  "newsText": "Recent progress across ARV Freight and our in-house digital platforms.",
+  "news": [
+    [
+      "December 2026",
+      "ARV Freight opens early access",
+      "Freight teams can now request an invitation to the platform or book a personalised demo.",
+      "Request early access",
+      "https://arvfreight.com"
+    ],
+    [
+      "December 2026",
+      "Request a quote online",
+      "One form for sea, air and land freight or warehouse space, with document upload. Our team replies by email or WhatsApp.",
+      "Request a quote",
+      "https://inquiry.arvfreight.com"
+    ],
+    [
+      "Available now",
+      "Free customs tools for Malaysia",
+      "Find an HS code with import duty and SST, or check whether your cargo is prohibited or restricted. No sign-up needed.",
+      "Try the HS Code Matcher",
+      "https://arvfreight.com/hs-code-matcher"
+    ],
+    [
+      "December 2026",
+      "Our in-house ERP goes live",
+      "Warehouse, billing, accounting and inquiries in one system, with quotations customers can sign on their phone.",
+      "",
+      ""
+    ],
+    [
+      "December 2026",
+      "TidyLead becomes a web app",
+      "Our AI-native CRM now installs on phone and desktop, and opens even when offline.",
+      "",
+      ""
+    ],
+    [
+      "December 2026",
+      "One sign-in for every team",
+      "ERP, HRMS and TidyLead now open with a single staff account.",
+      "",
+      ""
+    ]
+  ],
+  "toolsLabel": "FREE TOOLS",
+  "toolsTitle": "Try ARV Freight before you sign up.",
+  "toolsText": "Public tools for Malaysian importers and exporters.",
+  "tools": [
+    [
+      "AI HS Code Matcher",
+      "Describe your product in plain words and get its Malaysian HS code, import duty and SST from the official customs tariff (PDK 2025).",
+      "Find an HS code",
+      "https://arvfreight.com/hs-code-matcher"
+    ],
+    [
+      "Prohibited & restricted goods",
+      "Search JKDM import and export schedules by HS code or product to see which licence, permit or approval applies.",
+      "Check your cargo",
+      "https://arvfreight.com/prohibited-goods"
+    ],
+    [
+      "Freight & warehouse quote",
+      "Tell us what you are shipping and where. Our team replies with a quotation by email or WhatsApp.",
+      "Request a quote",
+      "https://inquiry.arvfreight.com"
+    ]
+  ],
+  "toolsNote": "Results are a guide only. Always confirm with JKDM or a licensed customs agent before you declare.",
+  "quoteCta": "Request a quote"
 }

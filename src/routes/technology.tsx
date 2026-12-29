@@ -5,7 +5,7 @@ export const Route = createFileRoute("/technology")({
   head: () =>
     pageHead(
       "Technology & Digital Innovation",
-      "ARV Tech’s dual-track technology strategy: ARV Freight, TidyLead and HRMS, plus IoT and sm4rtSeal research.",
+      "ARV Tech’s dual-track technology strategy: ARV Freight, TidyLead, HRMS and ERP, plus IoT and sm4rtSeal research.",
     ),
   component: TechnologyPage,
 });

@@ -98,7 +98,7 @@ export function Footer() {
             <p className="preserve-lines">{t.footerText}</p>
             <a
               className="external-link"
-              href="https://www.arvfreight.com"
+              href="https://arvfreight.com"
               target="_blank"
               rel="noreferrer"
             >
